@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Word-by-word scores</title>
+<style>
+:root {
+  --bg: #f7f6f2; --panel: #ffffff; --ink: #17160f; --muted: #5d5b54; --line: #e2e0d8; --soft: #efede6;
+  --up: 235,104,52; --down: 42,120,214; --accent: #1f5fb0;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14130f; --panel: #1d1c17; --ink: #ecebe4; --muted: #a3a097; --line: #36342c; --soft: #26251f;
+    --up: 244,132,84; --down: 96,160,240; --accent: #8ab8f5; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #14130f; --panel: #1d1c17; --ink: #ecebe4; --muted: #a3a097; --line: #36342c; --soft: #26251f;
+  --up: 244,132,84; --down: 96,160,240; --accent: #8ab8f5; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--bg); color: var(--ink);
+  font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  padding-block: 20px 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+h1 { font-size: 22px; line-height: 1.2; margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+p { margin: 0; }
+.lede { color: var(--muted); max-width: 70ch; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: end; }
+.field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.field > span { font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+select, button {
+  font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 7px; padding: 6px 10px; max-width: 100%;
+}
+button { cursor: pointer; }
+button:hover { border-color: var(--muted); }
+:is(select, button, a, .t):focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 7px; overflow: hidden; background: var(--panel); }
+.seg button { border: 0; border-radius: 0; border-left: 1px solid var(--line); background: transparent; }
+.seg button:first-child { border-left: 0; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.row { display: flex; gap: 6px; max-width: 100%; }
+.row select { min-width: 0; flex: 1 1 0; }
+.field { max-width: 100%; }
+@media (max-width: 560px) { .detail { min-height: 84px; } .controls > .field:first-child { width: 100%; } }
+.legend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; color: var(--muted); font-size: 12.5px; }
+.ramp { width: 180px; height: 12px; border-radius: 6px; border: 1px solid var(--line);
+  background: linear-gradient(90deg, rgba(var(--down),0.62), rgba(var(--down),0) 50%, rgba(var(--up),0) 50%, rgba(var(--up),0.62)); }
+.prompt { background: var(--soft); border-radius: 9px; padding: 10px 14px; }
+.prompt b { font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 600; display: block; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; }
+@media (max-width: 860px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 11px; min-width: 0; overflow: hidden; }
+.card header { padding: 12px 16px 6px; display: flex; flex-direction: column; gap: 2px; }
+.card h2 { margin: 0; font-size: 15px; }
+.meta { color: var(--muted); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+svg.spark { display: block; width: 100%; height: 64px; }
+.spark .zero { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 3; }
+.spark .mean { stroke: var(--ink); stroke-width: 1; }
+.spark .curve { fill: none; stroke: var(--ink); stroke-width: 1.4; }
+.spark .cursor { stroke: var(--accent); stroke-width: 1.5; }
+.spark text { fill: var(--muted); font-size: 10px; }
+.text { padding: 10px 16px 18px; font: 15.5px/1.75 Georgia, "Iowan Old Style", "Times New Roman", serif; white-space: pre-wrap; overflow-wrap: anywhere; }
+.t { border-radius: 3px; cursor: default; }
+.t.note { text-decoration: underline dotted var(--muted); text-underline-offset: 3px; }
+.t.sel { outline: 2px solid var(--accent); outline-offset: 0; }
+.nl { color: var(--muted); font-family: system-ui, sans-serif; font-size: 12px; }
+.notemark { font: 11px/1 system-ui, sans-serif; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 2px 5px; margin-right: 4px; }
+.detail {
+  position: sticky; bottom: 0; background: var(--panel); border: 1px solid var(--line); border-bottom: 0; border-radius: 11px 11px 0 0;
+  padding: 10px 16px calc(12px + env(safe-area-inset-bottom, 0px)); min-height: 132px; max-height: 44vh; overflow: auto;
+  box-shadow: 0 -6px 18px rgba(0,0,0,0.08); display: flex; flex-direction: column; gap: 6px;
+}
+.detail .tok { font: 15px Georgia, serif; }
+.detail .nums { color: var(--muted); font-variant-numeric: tabular-nums; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+td { padding: 2px 10px 2px 0; vertical-align: top; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.on { color: var(--muted); }
+a { color: var(--accent); }
+details.help { background: var(--soft); border-radius: 9px; padding: 8px 14px; }
+details.help summary { cursor: pointer; font-weight: 600; }
+details.help ul { margin: 8px 0 4px; padding-left: 18px; max-width: 76ch; }
+details.help li { margin: 3px 0; }
+.swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; vertical-align: baseline; margin-right: 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Word-by-word scores for LitBench stories</h1>
+  <p class="lede">Two stories written for the same prompt: the one readers upvoted more, and the other. Each token (a word or word piece) is tinted by how much it pushes the probe's score for the story up or down, compared with an average token. Point at a token, or tap it, to see the features behind it.</p>
+
+  <details class="help">
+    <summary>How to read this page</summary>
+    <ul id="help"></ul>
+  </details>
+
+  <div class="controls">
+    <label class="field"><span>Pair</span>
+      <div class="row"><button id="prev" aria-label="Previous pair">&larr;</button><select id="pair"></select><button id="next" aria-label="Next pair">&rarr;</button></div>
+    </label>
+    <label class="field"><span>Colour by</span><select id="measure"></select></label>
+    <div class="field"><span>Average over</span>
+      <div class="seg" id="win" role="group" aria-label="Tokens averaged">
+        <button data-w="1" aria-pressed="false">1 token</button><button data-w="9" aria-pressed="true">9 tokens</button><button data-w="31" aria-pressed="false">31 tokens</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="legend"><span>pushes the score down</span><span class="ramp" aria-hidden="true"></span><span>pushes it up</span><span id="scale"></span></div>
+  <div class="prompt"><b>Prompt</b><span id="prompt"></span></div>
+  <div class="grid" id="grid"></div>
+  <div class="detail" id="detail" aria-live="polite"></div>
+</div>
+
+<script>
+const D = /*DATA*/null;
+const state = { pair: 0, measure: "sae", win: 9, sel: null };
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const fmt = (v, d = 2) => (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(d);
+const SVGNS = "http://www.w3.org/2000/svg";
+const svg = (tag, attrs) => { const e = document.createElementNS(SVGNS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
+
+function series(st, m) {
+  if (m === "sae") return st.sae;
+  if (m === "dense") return st.dense;
+  const j = +m.slice(1);
+  return st.themes.map(r => r[j]);
+}
+function smooth(v, w) {
+  if (w <= 1) return v;
+  const h = (w - 1) / 2, c = new Float64Array(v.length + 1);
+  for (let i = 0; i < v.length; i++) c[i + 1] = c[i] + v[i];
+  return Array.from(v, (_, i) => { const a = Math.max(0, i - h), b = Math.min(v.length, i + h + 1); return (c[b] - c[a]) / (b - a); });
+}
+const scaleCache = new Map();
+function scaleFor(m, w) {
+  const key = m + "|" + w;
+  if (!scaleCache.has(key)) {
+    const all = [];
+    for (const p of D.pairs) for (const st of p.stories) for (const x of smooth(series(st, m), w)) all.push(Math.abs(x));
+    all.sort((a, b) => a - b);
+    scaleCache.set(key, Math.max(all[Math.floor(all.length * 0.98)], 1e-6));
+  }
+  return scaleCache.get(key);
+}
+function tint(v, s) {
+  const a = Math.min(1, Math.abs(v) / s) * 0.62;
+  return a < 0.02 ? "transparent" : `rgba(var(--${v >= 0 ? "up" : "down"}),${a.toFixed(3)})`;
+}
+function measureName(m) { return m === "sae" ? "SAE probe: push on the score" : m === "dense" ? "Dense probe: token score" : "Theme: " + D.themes[+m.slice(1)]; }
+
+function spark(stories, k) {
+  const W = 600, H = 64, pad = 6;
+  const vals = stories.map(st => smooth(series(st, state.measure), 31));
+  const top = Math.max(1e-6, ...vals.flat().map(Math.abs));
+  const y = v => H / 2 - (v / top) * (H / 2 - pad);
+  const v = vals[k], n = v.length, x = i => pad + (i / Math.max(1, n - 1)) * (W - 2 * pad);
+  const g = svg("svg", { class: "spark", viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: "none", role: "img", "aria-label": "Score across the story, averaged over 31 tokens" });
+  g.appendChild(svg("line", { class: "zero", x1: 0, x2: W, y1: y(0), y2: y(0) }));
+  const mean = series(stories[k], state.measure).reduce((a, b) => a + b, 0) / n;
+  g.appendChild(svg("line", { class: "mean", x1: 0, x2: W, y1: y(mean), y2: y(mean), opacity: 0.35 }));
+  g.appendChild(svg("polyline", { class: "curve", points: v.map((q, i) => x(i).toFixed(1) + "," + y(q).toFixed(1)).join(" ") }));
+  const cur = svg("line", { class: "cursor", x1: -9, x2: -9, y1: 0, y2: H });
+  g.appendChild(cur);
+  g._move = i => { const p = i == null ? -9 : x(i); cur.setAttribute("x1", p); cur.setAttribute("x2", p); };
+  return g;
+}
+
+let sparks = [];
+function render() {
+  const p = D.pairs[state.pair], s = scaleFor(state.measure, state.win);
+  $("prompt").textContent = p.prompt;
+  $("scale").textContent = `Full colour at ±${s.toFixed(2)}. Zero is an average token${state.measure[0] === "t" ? " with none of this theme" : ""}.`;
+  const grid = $("grid");
+  grid.replaceChildren();
+  sparks = [];
+  p.stories.forEach((st, k) => {
+    const card = el("section", "card"), head = el("header");
+    head.appendChild(el("h2", null, (k === 0 ? "Winner" : "Loser") + ` · ${p.up[k].toLocaleString()} upvotes`));
+    const ms = st.sae.reduce((a, b) => a + b, 0) / st.n, md = st.dense.reduce((a, b) => a + b, 0) / st.n;
+    head.appendChild(el("div", "meta", `${st.n} tokens · story mean: SAE ${fmt(ms)}, dense ${fmt(md)}`));
+    card.appendChild(head);
+    const sp = spark(p.stories, k);
+    sparks.push(sp);
+    card.appendChild(sp);
+    const body = el("div", "text"), v = smooth(series(st, state.measure), state.win), frag = document.createDocumentFragment();
+    st.tok.forEach((w, i) => {
+      if (i === st.cut && st.cut < st.n) frag.appendChild(el("span", "notemark", "note to readers"));
+      const t = el("span", "t" + (i >= st.cut ? " note" : ""));
+      if (w.includes("\n")) { t.appendChild(el("span", "nl", "¶")); t.appendChild(document.createTextNode(w)); }
+      else t.textContent = w;
+      t.style.background = tint(v[i], s);
+      t.dataset.k = k; t.dataset.i = i;
+      frag.appendChild(t);
+    });
+    body.appendChild(frag);
+    card.appendChild(body);
+    grid.appendChild(card);
+  });
+  showDetail(state.sel);
+}
+
+function showDetail(sel) {
+  const box = $("detail");
+  box.replaceChildren();
+  sparks.forEach((sp, k) => sp._move(sel && sel.k === k ? sel.i : null));
+  if (!sel) { box.appendChild(el("div", "nums", "Point at a token, or tap it, to see its score and the features behind it.")); return; }
+  const st = D.pairs[state.pair].stories[sel.k], i = sel.i;
+  const shown = smooth(series(st, state.measure), state.win)[i];
+  const head = el("div", "tok");
+  head.appendChild(el("b", null, JSON.stringify(st.tok[i])));
+  head.appendChild(el("span", "nums", `  token ${i + 1} of ${st.n}, ${sel.k === 0 ? "winner" : "loser"}${i >= st.cut ? ", inside a note to readers" : ""}`));
+  box.appendChild(head);
+  box.appendChild(el("div", "nums", `SAE push ${fmt(st.sae[i])} · dense score ${fmt(st.dense[i])} · shown colour value ${fmt(shown)} (${measureName(state.measure)}, averaged over ${state.win})`));
+  const chips = el("div", "chips");
+  st.themes[i].map((x, j) => [x, j]).filter(a => Math.abs(a[0]) >= 0.05).sort((a, b) => Math.abs(b[0]) - Math.abs(a[0]))
+    .forEach(([x, j]) => chips.appendChild(el("span", "chip", `${D.themes[j]} ${fmt(x)}`)));
+  if (chips.children.length) box.appendChild(chips);
+  const tb = el("table");
+  st.fi[i].forEach((f, q) => {
+    const tr = el("tr"), info = D.features[f] || { theme: "", on: [] };
+    const a = el("a", null, "feature " + f);
+    a.href = "https://www.neuronpedia.org/gemma-2-2b/12-gemmascope-res-16k/" + f; a.target = "_blank"; a.rel = "noopener";
+    const c0 = el("td"); c0.appendChild(a);
+    tr.appendChild(c0);
+    tr.appendChild(el("td", "num", fmt(st.fv[i][q], 1)));
+    tr.appendChild(el("td", null, info.theme));
+    tr.appendChild(el("td", "on", info.on.length ? "most often on: " + info.on.map(o => JSON.stringify(o[0]) + " " + o[1] + "%").join(", ") : ""));
+    tb.appendChild(tr);
+  });
+  box.appendChild(tb);
+}
+
+function pick(target, pin) {
+  const t = target.closest && target.closest(".t");
+  if (!t) return;
+  if (pin) { document.querySelectorAll(".t.sel").forEach(x => x.classList.remove("sel")); t.classList.add("sel"); }
+  state.sel = { k: +t.dataset.k, i: +t.dataset.i };
+  showDetail(state.sel);
+}
+let pinned = false;
+$("grid").addEventListener("mouseover", e => { if (!pinned) pick(e.target, false); });
+$("grid").addEventListener("click", e => { if (e.target.closest(".t")) { pinned = true; pick(e.target, true); } else { pinned = false; document.querySelectorAll(".t.sel").forEach(x => x.classList.remove("sel")); } });
+
+function setPair(i) { state.pair = (i + D.pairs.length) % D.pairs.length; $("pair").value = state.pair; state.sel = null; pinned = false; render(); }
+D.pairs.forEach((p, i) => { const o = el("option", null, `${i + 1}. ${p.label}`); o.value = i; $("pair").appendChild(o); });
+[["sae", "SAE probe: push on the score"], ["dense", "Dense probe: token score"]].concat(D.themes.map((t, j) => ["t" + j, "Theme: " + t]))
+  .forEach(([v, name]) => { const o = el("option", null, name); o.value = v; $("measure").appendChild(o); });
+$("pair").addEventListener("change", e => setPair(+e.target.value));
+$("prev").addEventListener("click", () => setPair(state.pair - 1));
+$("next").addEventListener("click", () => setPair(state.pair + 1));
+$("measure").addEventListener("change", e => { state.measure = e.target.value; render(); });
+$("win").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  state.win = +b.dataset.w;
+  $("win").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
+  render();
+});
+const F = D.facts;
+[
+  "A token is a word or a piece of a word, as the language model splits the text. The sign ¶ marks a line break.",
+  "SAE probe: a token's push is the sum, over all features, of how strongly the feature fires on the token times the probe's weight for it. The average of the pushes over a story gives the story's score.",
+  "Dense probe: the same idea with the model's raw activations instead of SAE features. Its token scores average exactly to the story's score.",
+  "Every value is measured against an average token of the test stories, so a tint means better or worse than average, not good or bad in itself.",
+  `One token says little. Token pushes vary with a standard deviation of ${F.sd_tok.toFixed(1)}, while the winner's story mean is only ${F.gap.toFixed(2)} above the loser's on average. Averaging over 9 or 31 tokens shows the passages that matter.`,
+  "The line above each story is the score averaged over 31 tokens, from the first token to the last. The dashed line is an average token; the faint line is the story's own mean.",
+  "A theme view shows only the push from that theme's features. The features are listed with the tokens they most often sit on in the test stories; the link opens the feature on Neuronpedia.",
+  "Text after the mark “note to readers” was written by the author to readers (an edit line, thanks, a link), not as part of the story.",
+].forEach(t => $("help").appendChild(el("li", null, t)));
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+# Python 3.12. Everything under src/ runs on a laptop (CPU) with these packages.
+numpy==2.2.6
+pandas==2.2.3
+pyarrow==18.1.0
+scikit-learn==1.5.2
+scipy==1.14.1
+joblib==1.6.0
+matplotlib==3.9.4
+textstat==0.7.3
+vaderSentiment==3.3.2
+setuptools==75.8.0
+
+# Only for the LLM-judge scripts (litbench_judge_run.py, litbench_claims.py, litbench_blind.py), which call paid hosted models.
+boto3==1.44.18
+anthropic==2.16.0
+
+# The notebooks/ run on a GPU (Google Colab T4) and use torch, transformers, huggingface_hub and tqdm,
+# which Colab provides. On another GPU machine, install those as well.

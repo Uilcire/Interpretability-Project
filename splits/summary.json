@@ -1,0 +1,38 @@
+{
+ "seed": 230,
+ "hanna": {
+  "train": {
+   "prompts": 67,
+   "stories": 737
+  },
+  "val": {
+   "prompts": 14,
+   "stories": 154
+  },
+  "test": {
+   "prompts": 15,
+   "stories": 165
+  }
+ },
+ "litbench": {
+  "pairs_in_file": 43827,
+  "duplicate_pairs_removed": 88,
+  "groups": 12416,
+  "train": {
+   "pairs": 34993,
+   "groups": 9753,
+   "stories": 39816
+  },
+  "val": {
+   "pairs": 4373,
+   "groups": 1343,
+   "stories": 5246
+  },
+  "test": {
+   "pairs": 4373,
+   "groups": 1320,
+   "stories": 5248
+  },
+  "largest_group_pairs": 204
+ }
+}

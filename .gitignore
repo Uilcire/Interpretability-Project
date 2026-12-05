@@ -1,0 +1,16 @@
+# API keys: never commit
+.env
+
+# Data, caches and outputs (large; rebuilt by the scripts)
+data/
+results/
+report/figures/
+*.npz
+*.parquet
+
+# Python and OS clutter
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.DS_Store

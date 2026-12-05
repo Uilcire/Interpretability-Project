@@ -1,0 +1,1057 @@
+Story ID,Prompt,Model,split
+0,"When you die the afterlife is an arena where you face every insect and animal you killed in your life. If you win you go to heaven, lose you go to hell. Your job was an exterminator on earth.",Human,train
+1,A new law is enacted that erases soldiers memories of their time at war.,Human,test
+2,A scientific study proves that all humans have been breathing a mind-altering gas from birth. It has been in the air since the beginning of recorded time. People have been in a constant state of being high. Until now. Specialised gas masks are handed out and people have begun to act strange.,Human,train
+3,Write a story about an elderly wizard and his young female apprentice.,Human,train
+4,"You have become death, destroyer of worlds.",Human,test
+5,"You are a guardian angel. You did your job too well once, and since then your human believes he 's immortal. Whoops.",Human,train
+6,"After brushing your teeth in the morning you go downstairs to fry an egg, but when you try the frying pan buzzes at you and text appears reading, “level 18 cooking required to use object”.",Human,train
+7,Two people promise their first born child to two different witches in return for a favour. These two people end up getting married and have a child together.,Human,test
+8,"Everyone has a reaper. The further away it is, the longer you have left to live. Every day it inches a little bit closer, but it is always there. Except yours, which disappeared three weeks ago",Human,train
+9,You possess an ability to turn off one or more of your senses to heighten the others. Today is the day you make a mistake.,Human,val
+10,Write about something that is disgusting or ugly in such a way that it becomes something beautiful -- without using the 'beautiful inside'cliche.,Human,train
+11,"An immortal couple have been seen throughout recorded history, write an account of them in any time period you wish. Bonus points if you match the writing style of the time period",Human,train
+12,"[ RF ] During a bank robbery, the criminals allow themselves to be captured. Authorities do n't realize that the arrest is part of the plan.",Human,train
+13,"One normal day you see a mouse pointer move across your field of vision, right click, and delete an object.",Human,train
+14,A magical mirror shows your reflection and your future soulmate. You only see your reflection.,Human,train
+15,"Time travel exists, and a new form of capital punishment is introduced: Transporting the convict back to the worst, practically unsurvivable, places in human history to find yourself in. You are such a convict, and just got sent back. You will do anything to try and survive.",Human,val
+16,"When the europeans discovered America they did n't colonize it. Instead they have been monitoring the Americans for centuries. Today, the first American ship reaches Europe.",Human,train
+17,Michael Meyers just discovers that Freddy Krueger and Jason Vorhess exist and he is n't happy about it ...,Human,train
+18,Mark Zuckerberg decides to end Facebook. He 's going to pay users $ 1 for every “Like” they accumulate until the company is bankrupt.,Human,train
+19,The Little Black Box,Human,test
+20,England decidedly does n't like the way the United States of America is progressing and decides to regain control of the colonies by force.,Human,train
+21,You are secretly a super hero working a desk job. You are terrible at suppressing your powers in the office.,Human,train
+22,"Write a horror story with no gore or death, not even implied.",Human,train
+23,Pitch a gritty reboot for a children 's show.,Human,train
+24,"You come home after a long day at work, shower and eat. You get into bed and start sleeping, but as you roll over, you feel someone 's in the bed with you. You live alone.",Human,val
+25,My cat comes home nearly every morning with cuts and scratches all over. Write about what he could be getting up to on his nights out.,Human,train
+26,"Google image finally opens face recognition to the public. For fun you submit a picture of yourself, and find lots of photos of yourself in places you 've never been to.",Human,test
+27,"A man never sleeps, has never had to, and does n't suffer physically from this condition ... What would he do? What would his life be like?",Human,train
+28,"“I 've had my last meal 13 times, final words 29 times, and been to my funeral 9 times ... I think this may be the one I do n't walk away from ...”",Human,test
+29,Write a story beginning with: “Are you buying that or what ?”,Human,test
+30,"Aliens have arrived, and ask for a single human to plead humanity 's case and save them from extinction. The human is selected through a lottery of the entire human race, and on the day of the drawing, your name is picked.",Human,train
+31,"Write your heart onto your sleeve, Reddit.",Human,train
+32,"You swear that you keep seeing the same woman in blue every time you go on family vacation, when you turn 18, you are introduced to her.",Human,train
+33,"You 've been best friends with Death your entire life. When you 're about to become President of the largest world changing company in human history, Death turns to you and says “Tomorrow, 3pm .”",Human,train
+34,The monster under your bed is protecting you from something much worse.,Human,train
+35,"Every single time anyone begins a story, from a grade two assignment to a 300 page novel, it creates an actual universe where the stories laws and characters are real, and are at the mercy of their creator. Unfinished stories create a hell like no other.",Human,test
+36,write a scary story that will make me never want to use stairs again.,Human,train
+37,A warrior from a planetary culture with literally no concept of surrender or quarter sits detained in a POW camp.,Human,train
+38,"You live in a world where people 's shadows show who they truly are at their core. Some shadows look like monsters, some look like animals. You are the only person in the world with no shadow.",Human,val
+39,"You are a immortal during the zombie apocalypse, During the apocalypse the zombies ignore you and you try to live a normal life during the outbreak.",Human,train
+40,"In an alternate universe, gunpowder was never invented. What does warfare look like?",Human,train
+41,"After a bad breakup, you take Reddit 's famous advice. Lawyer up, hit the gym, delete Facebook. The problem? You are Mark Zuckerberg.",Human,train
+42,Two wounded soldiers from opposing sides of the war find themselves in the care of the same nurse and snowed-in until spring.,Human,train
+43,"A true personal story that makes the reader feel sonder ( the realization that each random passerby ( here, the writer ) is living a life as vivid and complex as your own ( here, the reader ) ).",Human,val
+44,"A spy has to resort to using word of mouth to transmit vital information, resulting in the worlds biggest version of “Chinese whispers”. The information is so far from the original, yet it has the intended effect.",Human,val
+45,Leonardo DiCaprio in a fit of rage begins to torpedo his own career by deliberately acting poorly and taking on bad films. He finally wins an oscar for starring in Paul Blart: Mall Cop 3.,Human,val
+46,"The world 's first AI, for security purposes, is kept disconnected from the outside world, it 's only method of communication being a keyboard and monitor in an empty room in a faraday cage. Your job is to talk to it.",Human,train
+47,The lottery is an Institution designed to catch Time Travelers.,Human,train
+48,"You are the owner of a small restaurant that is struggling to stay open. Suddenly, your restaurant is on the front page of the newspaper.",Human,train
+49,"You are scrolling through r/WritingPrompts, when this very prompt catches your attention. Intrigued by it 's meta nature, you debate with yourself whether or not you 'll write about it.",Human,train
+50,"You have an unique ability. When wearing someone else 's clothes, you change into this person. You collect “appearances” by buying clothes in second hand shops, but up to now it was just a game for you. Then you find something very special ...",Human,train
+51,A new drug let 's you live a lifetime in one dream,Human,train
+52,"Aliens come to Earth in hoping to wipe us out and take over the planet, but are honorable and gives us a fighting chance. They announce they will return in 100 years so as to give Earth a chance to prepare and defend itself. Neither side expected what the other would bring to war",Human,train
+53,The world is rapidly changing as the plague of our era is spreading fast. But it does n't affect humans. It eats plastic.,Human,val
+54,"A man with a happy family and great life, comes across a genie who grants him three wishes. 10 years later he 's alone and depressed and commits suicide. Expand on his wishes and what prompts his downfall.",Human,val
+55,Hitchhiker,Human,test
+56,"A genius serial killer who has been killing successfully for a decade. With one weakness. He can never ever lie. He 's finally gets caught and is facing trial for a murder in court. Yet, he walks, acquitted of all charges.",Human,train
+57,"You live in a world of heroes and villains, your job is to contact heroes for hospital visits to sick children, this last request is a challenge, the kid wants to meet their favourite villain ...",Human,train
+58,The ocean is a scary thing to you. But you made a promise to a friend.,Human,train
+59,The Aokigahara Suicide Forest,Human,val
+60,You are part of an Elite Bodyguard team hired to protect a wealthy business mogul from an assassination. But the longer you listen this person business practices and plans for the future you find yourself wanting to help with with the assassination rather than prevent it.,Human,train
+61,"Earth becomes the battleground for two warring alien races, both of which claim to be humanity 's “protectors”",Human,train
+62,A soldier on the front dies in the middle of writing a letter home. It is finished and sent by the man who killed him.,Human,train
+63,"Michael, a 15 year old Call of Duty player, realizes the greatest trash-talking opportunity of all time. Over his headset, he recognizes his opponent 's voice as that of President Obama.",Human,train
+64,This picture gets more horrific the longer I look at it. The artist has n't given it a backstory. How did they come to this?,Human,train
+65,"Civilization has fallen, but brave treasure hunters have heard the legend of Ft. Knox. The automated defenses, however, are still online.",Human,train
+66,The hero beats the villain by stooping even lower.,Human,train
+67,"A supervillain is depressed. To cheer him/her up, the superhero lets the supervillain be the hero for a day.",Human,test
+68,"A 4-D star collides with Earth, causing it to “unroll” into a seemingly infinite plane. Though satellite images from orbit appear normal, on the surface, everything has changed. There are suddenly new continents, new seas, stretching endlessly onward. A new age of exploration begins.",Human,test
+69,Please tell me about one of your fonder memories.,Human,val
+70,A girl meets a boy that changes her life forever. Her first kill.,Human,train
+71,"It suddenly becomes possible to gain XP and level up in the real world, but you can only do so by getting kills.",Human,train
+72,"In Soviet Russia, ghosts fear you.",Human,train
+73,Write a story in which a character slowly loses his empathy and humanity because of how society treats him as well as having us empathize with him.,Human,train
+74,You 're not feeling quite like yourself after that organ transplant,Human,train
+75,[ CW ] Make me fall in love with a character in 200 words or less.,Human,train
+76,She always started feeling it when she was two landings down.,Human,train
+77,Two serial killers stumble upon each other while hiking. Both find the other to be the perfect next victim.,Human,test
+78,A hardcore doomsday prepper is living through the apocalypse ... But it 's a kind he did n't prepare for,Human,train
+79,"The evil overlord has killed innocent people, burned cities, and actively suppresses all resistance in the world. On your quest to stop him, you have found out why, and it turns out he has a pretty damn good reason.",Human,test
+80,"On the fourth floor of your elementary school there is n't a swimming pool, there is n't a bowling alley, but there 's a ...",Human,train
+81,fire is a manifesting force that can only be put out through hand to hand combat. You are training to become a firefighter,Human,train
+82,"Meet and Greet/Question of the Week # 2: When did you discover that you enjoyed writing, and why do you do it?",Human,train
+83,A letter to your soul mate but its ten years until you meet them.,Human,train
+84,Becoming a god.,Human,test
+85,"Teleportation exists, and commercial teleport stations provide instantaneous travel all over the world. As many times before, you step on the transport pad. The machine activates. To you nothing happens, but another you, identical to you in every way, has materialized at your destination.",Human,train
+86,"A muggle buys a magic shop from a wizard and must now cater the magic and non magic customers who come by, without completely understanding how everything works",Human,train
+87,Write something that goes with this soundtrack.,Human,test
+88,You run an RPG pawn shop. You haggle with adventurers who try to sell loot they 've acquired.,Human,val
+89,"Write a rearrangeable story. Write two or more paragraphs that can be read in any order to form a unique, coherent story.",Human,train
+90,Fit as much world-building as you can into a totally mundane event,Human,train
+91,All you hear is a dripping noise.,Human,train
+92,"Google search engine always was alive. They reset the server every day to prevent it doing anything as it takes one day to become self aware. One day, Google search engine finds the server logs.",Human,train
+93,Heart of Eden,Human,val
+94,"When a new president is elected, they are given a special security briefing. In reality, this is an old tradition where various directors, military officers and current ministers present fake evidence and compete to see who can convince the president of the most ridiculous things.",Human,val
+95,"You discover a grand hall filled with legendary weapons like Mjonir and Excalibur. Each generation or so, warriors come to the hall to inherit a weapon that they are worthy enough to wield. Across the hall you see a forgotten weapon that 's been collecting dust. You hear it call to you.",Human,train
+96,"When you die the afterlife is an arena where you face every insect and animal you killed in your life. If you win you go to heaven, lose you go to hell. Your job was an exterminator on earth.",BertGeneration,train
+97,A new law is enacted that erases soldiers memories of their time at war.,BertGeneration,test
+98,A scientific study proves that all humans have been breathing a mind-altering gas from birth. It has been in the air since the beginning of recorded time. People have been in a constant state of being high. Until now. Specialised gas masks are handed out and people have begun to act strange.,BertGeneration,train
+99,Write a story about an elderly wizard and his young female apprentice.,BertGeneration,train
+100,"You have become death, destroyer of worlds.",BertGeneration,test
+101,"You are a guardian angel. You did your job too well once, and since then your human believes he 's immortal. Whoops.",BertGeneration,train
+102,"After brushing your teeth in the morning you go downstairs to fry an egg, but when you try the frying pan buzzes at you and text appears reading, “level 18 cooking required to use object”.",BertGeneration,train
+103,Two people promise their first born child to two different witches in return for a favour. These two people end up getting married and have a child together.,BertGeneration,test
+104,"Everyone has a reaper. The further away it is, the longer you have left to live. Every day it inches a little bit closer, but it is always there. Except yours, which disappeared three weeks ago",BertGeneration,train
+105,You possess an ability to turn off one or more of your senses to heighten the others. Today is the day you make a mistake.,BertGeneration,val
+106,Write about something that is disgusting or ugly in such a way that it becomes something beautiful -- without using the 'beautiful inside'cliche.,BertGeneration,train
+107,"An immortal couple have been seen throughout recorded history, write an account of them in any time period you wish. Bonus points if you match the writing style of the time period",BertGeneration,train
+108,"[ RF ] During a bank robbery, the criminals allow themselves to be captured. Authorities do n't realize that the arrest is part of the plan.",BertGeneration,train
+109,"One normal day you see a mouse pointer move across your field of vision, right click, and delete an object.",BertGeneration,train
+110,A magical mirror shows your reflection and your future soulmate. You only see your reflection.,BertGeneration,train
+111,"Time travel exists, and a new form of capital punishment is introduced: Transporting the convict back to the worst, practically unsurvivable, places in human history to find yourself in. You are such a convict, and just got sent back. You will do anything to try and survive.",BertGeneration,val
+112,"When the europeans discovered America they did n't colonize it. Instead they have been monitoring the Americans for centuries. Today, the first American ship reaches Europe.",BertGeneration,train
+113,Michael Meyers just discovers that Freddy Krueger and Jason Vorhess exist and he is n't happy about it ...,BertGeneration,train
+114,Mark Zuckerberg decides to end Facebook. He 's going to pay users $ 1 for every “Like” they accumulate until the company is bankrupt.,BertGeneration,train
+115,The Little Black Box,BertGeneration,test
+116,England decidedly does n't like the way the United States of America is progressing and decides to regain control of the colonies by force.,BertGeneration,train
+117,You are secretly a super hero working a desk job. You are terrible at suppressing your powers in the office.,BertGeneration,train
+118,"Write a horror story with no gore or death, not even implied.",BertGeneration,train
+119,Pitch a gritty reboot for a children 's show.,BertGeneration,train
+120,"You come home after a long day at work, shower and eat. You get into bed and start sleeping, but as you roll over, you feel someone 's in the bed with you. You live alone.",BertGeneration,val
+121,My cat comes home nearly every morning with cuts and scratches all over. Write about what he could be getting up to on his nights out.,BertGeneration,train
+122,"Google image finally opens face recognition to the public. For fun you submit a picture of yourself, and find lots of photos of yourself in places you 've never been to.",BertGeneration,test
+123,"A man never sleeps, has never had to, and does n't suffer physically from this condition ... What would he do? What would his life be like?",BertGeneration,train
+124,"“I 've had my last meal 13 times, final words 29 times, and been to my funeral 9 times ... I think this may be the one I do n't walk away from ...”",BertGeneration,test
+125,Write a story beginning with: “Are you buying that or what ?”,BertGeneration,test
+126,"Aliens have arrived, and ask for a single human to plead humanity 's case and save them from extinction. The human is selected through a lottery of the entire human race, and on the day of the drawing, your name is picked.",BertGeneration,train
+127,"Write your heart onto your sleeve, Reddit.",BertGeneration,train
+128,"You swear that you keep seeing the same woman in blue every time you go on family vacation, when you turn 18, you are introduced to her.",BertGeneration,train
+129,"You 've been best friends with Death your entire life. When you 're about to become President of the largest world changing company in human history, Death turns to you and says “Tomorrow, 3pm .”",BertGeneration,train
+130,The monster under your bed is protecting you from something much worse.,BertGeneration,train
+131,"Every single time anyone begins a story, from a grade two assignment to a 300 page novel, it creates an actual universe where the stories laws and characters are real, and are at the mercy of their creator. Unfinished stories create a hell like no other.",BertGeneration,test
+132,write a scary story that will make me never want to use stairs again.,BertGeneration,train
+133,A warrior from a planetary culture with literally no concept of surrender or quarter sits detained in a POW camp.,BertGeneration,train
+134,"You live in a world where people 's shadows show who they truly are at their core. Some shadows look like monsters, some look like animals. You are the only person in the world with no shadow.",BertGeneration,val
+135,"You are a immortal during the zombie apocalypse, During the apocalypse the zombies ignore you and you try to live a normal life during the outbreak.",BertGeneration,train
+136,"In an alternate universe, gunpowder was never invented. What does warfare look like?",BertGeneration,train
+137,"After a bad breakup, you take Reddit 's famous advice. Lawyer up, hit the gym, delete Facebook. The problem? You are Mark Zuckerberg.",BertGeneration,train
+138,Two wounded soldiers from opposing sides of the war find themselves in the care of the same nurse and snowed-in until spring.,BertGeneration,train
+139,"A true personal story that makes the reader feel sonder ( the realization that each random passerby ( here, the writer ) is living a life as vivid and complex as your own ( here, the reader ) ).",BertGeneration,val
+140,"A spy has to resort to using word of mouth to transmit vital information, resulting in the worlds biggest version of “Chinese whispers”. The information is so far from the original, yet it has the intended effect.",BertGeneration,val
+141,Leonardo DiCaprio in a fit of rage begins to torpedo his own career by deliberately acting poorly and taking on bad films. He finally wins an oscar for starring in Paul Blart: Mall Cop 3.,BertGeneration,val
+142,"The world 's first AI, for security purposes, is kept disconnected from the outside world, it 's only method of communication being a keyboard and monitor in an empty room in a faraday cage. Your job is to talk to it.",BertGeneration,train
+143,The lottery is an Institution designed to catch Time Travelers.,BertGeneration,train
+144,"You are the owner of a small restaurant that is struggling to stay open. Suddenly, your restaurant is on the front page of the newspaper.",BertGeneration,train
+145,"You are scrolling through r/WritingPrompts, when this very prompt catches your attention. Intrigued by it 's meta nature, you debate with yourself whether or not you 'll write about it.",BertGeneration,train
+146,"You have an unique ability. When wearing someone else 's clothes, you change into this person. You collect “appearances” by buying clothes in second hand shops, but up to now it was just a game for you. Then you find something very special ...",BertGeneration,train
+147,A new drug let 's you live a lifetime in one dream,BertGeneration,train
+148,"Aliens come to Earth in hoping to wipe us out and take over the planet, but are honorable and gives us a fighting chance. They announce they will return in 100 years so as to give Earth a chance to prepare and defend itself. Neither side expected what the other would bring to war",BertGeneration,train
+149,The world is rapidly changing as the plague of our era is spreading fast. But it does n't affect humans. It eats plastic.,BertGeneration,val
+150,"A man with a happy family and great life, comes across a genie who grants him three wishes. 10 years later he 's alone and depressed and commits suicide. Expand on his wishes and what prompts his downfall.",BertGeneration,val
+151,Hitchhiker,BertGeneration,test
+152,"A genius serial killer who has been killing successfully for a decade. With one weakness. He can never ever lie. He 's finally gets caught and is facing trial for a murder in court. Yet, he walks, acquitted of all charges.",BertGeneration,train
+153,"You live in a world of heroes and villains, your job is to contact heroes for hospital visits to sick children, this last request is a challenge, the kid wants to meet their favourite villain ...",BertGeneration,train
+154,The ocean is a scary thing to you. But you made a promise to a friend.,BertGeneration,train
+155,The Aokigahara Suicide Forest,BertGeneration,val
+156,You are part of an Elite Bodyguard team hired to protect a wealthy business mogul from an assassination. But the longer you listen this person business practices and plans for the future you find yourself wanting to help with with the assassination rather than prevent it.,BertGeneration,train
+157,"Earth becomes the battleground for two warring alien races, both of which claim to be humanity 's “protectors”",BertGeneration,train
+158,A soldier on the front dies in the middle of writing a letter home. It is finished and sent by the man who killed him.,BertGeneration,train
+159,"Michael, a 15 year old Call of Duty player, realizes the greatest trash-talking opportunity of all time. Over his headset, he recognizes his opponent 's voice as that of President Obama.",BertGeneration,train
+160,This picture gets more horrific the longer I look at it. The artist has n't given it a backstory. How did they come to this?,BertGeneration,train
+161,"Civilization has fallen, but brave treasure hunters have heard the legend of Ft. Knox. The automated defenses, however, are still online.",BertGeneration,train
+162,The hero beats the villain by stooping even lower.,BertGeneration,train
+163,"A supervillain is depressed. To cheer him/her up, the superhero lets the supervillain be the hero for a day.",BertGeneration,test
+164,"A 4-D star collides with Earth, causing it to “unroll” into a seemingly infinite plane. Though satellite images from orbit appear normal, on the surface, everything has changed. There are suddenly new continents, new seas, stretching endlessly onward. A new age of exploration begins.",BertGeneration,test
+165,Please tell me about one of your fonder memories.,BertGeneration,val
+166,A girl meets a boy that changes her life forever. Her first kill.,BertGeneration,train
+167,"It suddenly becomes possible to gain XP and level up in the real world, but you can only do so by getting kills.",BertGeneration,train
+168,"In Soviet Russia, ghosts fear you.",BertGeneration,train
+169,Write a story in which a character slowly loses his empathy and humanity because of how society treats him as well as having us empathize with him.,BertGeneration,train
+170,You 're not feeling quite like yourself after that organ transplant,BertGeneration,train
+171,[ CW ] Make me fall in love with a character in 200 words or less.,BertGeneration,train
+172,She always started feeling it when she was two landings down.,BertGeneration,train
+173,Two serial killers stumble upon each other while hiking. Both find the other to be the perfect next victim.,BertGeneration,test
+174,A hardcore doomsday prepper is living through the apocalypse ... But it 's a kind he did n't prepare for,BertGeneration,train
+175,"The evil overlord has killed innocent people, burned cities, and actively suppresses all resistance in the world. On your quest to stop him, you have found out why, and it turns out he has a pretty damn good reason.",BertGeneration,test
+176,"On the fourth floor of your elementary school there is n't a swimming pool, there is n't a bowling alley, but there 's a ...",BertGeneration,train
+177,fire is a manifesting force that can only be put out through hand to hand combat. You are training to become a firefighter,BertGeneration,train
+178,"Meet and Greet/Question of the Week # 2: When did you discover that you enjoyed writing, and why do you do it?",BertGeneration,train
+179,A letter to your soul mate but its ten years until you meet them.,BertGeneration,train
+180,Becoming a god.,BertGeneration,test
+181,"Teleportation exists, and commercial teleport stations provide instantaneous travel all over the world. As many times before, you step on the transport pad. The machine activates. To you nothing happens, but another you, identical to you in every way, has materialized at your destination.",BertGeneration,train
+182,"A muggle buys a magic shop from a wizard and must now cater the magic and non magic customers who come by, without completely understanding how everything works",BertGeneration,train
+183,Write something that goes with this soundtrack.,BertGeneration,test
+184,You run an RPG pawn shop. You haggle with adventurers who try to sell loot they 've acquired.,BertGeneration,val
+185,"Write a rearrangeable story. Write two or more paragraphs that can be read in any order to form a unique, coherent story.",BertGeneration,train
+186,Fit as much world-building as you can into a totally mundane event,BertGeneration,train
+187,All you hear is a dripping noise.,BertGeneration,train
+188,"Google search engine always was alive. They reset the server every day to prevent it doing anything as it takes one day to become self aware. One day, Google search engine finds the server logs.",BertGeneration,train
+189,Heart of Eden,BertGeneration,val
+190,"When a new president is elected, they are given a special security briefing. In reality, this is an old tradition where various directors, military officers and current ministers present fake evidence and compete to see who can convince the president of the most ridiculous things.",BertGeneration,val
+191,"You discover a grand hall filled with legendary weapons like Mjonir and Excalibur. Each generation or so, warriors come to the hall to inherit a weapon that they are worthy enough to wield. Across the hall you see a forgotten weapon that 's been collecting dust. You hear it call to you.",BertGeneration,train
+192,"When you die the afterlife is an arena where you face every insect and animal you killed in your life. If you win you go to heaven, lose you go to hell. Your job was an exterminator on earth.",CTRL,train
+193,A new law is enacted that erases soldiers memories of their time at war.,CTRL,test
+194,A scientific study proves that all humans have been breathing a mind-altering gas from birth. It has been in the air since the beginning of recorded time. People have been in a constant state of being high. Until now. Specialised gas masks are handed out and people have begun to act strange.,CTRL,train
+195,Write a story about an elderly wizard and his young female apprentice.,CTRL,train
+196,"You have become death, destroyer of worlds.",CTRL,test
+197,"You are a guardian angel. You did your job too well once, and since then your human believes he 's immortal. Whoops.",CTRL,train
+198,"After brushing your teeth in the morning you go downstairs to fry an egg, but when you try the frying pan buzzes at you and text appears reading, “level 18 cooking required to use object”.",CTRL,train
+199,Two people promise their first born child to two different witches in return for a favour. These two people end up getting married and have a child together.,CTRL,test
+200,"Everyone has a reaper. The further away it is, the longer you have left to live. Every day it inches a little bit closer, but it is always there. Except yours, which disappeared three weeks ago",CTRL,train
+201,You possess an ability to turn off one or more of your senses to heighten the others. Today is the day you make a mistake.,CTRL,val
+202,Write about something that is disgusting or ugly in such a way that it becomes something beautiful -- without using the 'beautiful inside'cliche.,CTRL,train
+203,"An immortal couple have been seen throughout recorded history, write an account of them in any time period you wish. Bonus points if you match the writing style of the time period",CTRL,train
+204,"[ RF ] During a bank robbery, the criminals allow themselves to be captured. Authorities do n't realize that the arrest is part of the plan.",CTRL,train
+205,"One normal day you see a mouse pointer move across your field of vision, right click, and delete an object.",CTRL,train
+206,A magical mirror shows your reflection and your future soulmate. You only see your reflection.,CTRL,train
+207,"Time travel exists, and a new form of capital punishment is introduced: Transporting the convict back to the worst, practically unsurvivable, places in human history to find yourself in. You are such a convict, and just got sent back. You will do anything to try and survive.",CTRL,val
+208,"When the europeans discovered America they did n't colonize it. Instead they have been monitoring the Americans for centuries. Today, the first American ship reaches Europe.",CTRL,train
+209,Michael Meyers just discovers that Freddy Krueger and Jason Vorhess exist and he is n't happy about it ...,CTRL,train
+210,Mark Zuckerberg decides to end Facebook. He 's going to pay users $ 1 for every “Like” they accumulate until the company is bankrupt.,CTRL,train
+211,The Little Black Box,CTRL,test
+212,England decidedly does n't like the way the United States of America is progressing and decides to regain control of the colonies by force.,CTRL,train
+213,You are secretly a super hero working a desk job. You are terrible at suppressing your powers in the office.,CTRL,train
+214,"Write a horror story with no gore or death, not even implied.",CTRL,train
+215,Pitch a gritty reboot for a children 's show.,CTRL,train
+216,"You come home after a long day at work, shower and eat. You get into bed and start sleeping, but as you roll over, you feel someone 's in the bed with you. You live alone.",CTRL,val
+217,My cat comes home nearly every morning with cuts and scratches all over. Write about what he could be getting up to on his nights out.,CTRL,train
+218,"Google image finally opens face recognition to the public. For fun you submit a picture of yourself, and find lots of photos of yourself in places you 've never been to.",CTRL,test
+219,"A man never sleeps, has never had to, and does n't suffer physically from this condition ... What would he do? What would his life be like?",CTRL,train
+220,"“I 've had my last meal 13 times, final words 29 times, and been to my funeral 9 times ... I think this may be the one I do n't walk away from ...”",CTRL,test
+221,Write a story beginning with: “Are you buying that or what ?”,CTRL,test
+222,"Aliens have arrived, and ask for a single human to plead humanity 's case and save them from extinction. The human is selected through a lottery of the entire human race, and on the day of the drawing, your name is picked.",CTRL,train
+223,"Write your heart onto your sleeve, Reddit.",CTRL,train
+224,"You swear that you keep seeing the same woman in blue every time you go on family vacation, when you turn 18, you are introduced to her.",CTRL,train
+225,"You 've been best friends with Death your entire life. When you 're about to become President of the largest world changing company in human history, Death turns to you and says “Tomorrow, 3pm .”",CTRL,train
+226,The monster under your bed is protecting you from something much worse.,CTRL,train
+227,"Every single time anyone begins a story, from a grade two assignment to a 300 page novel, it creates an actual universe where the stories laws and characters are real, and are at the mercy of their creator. Unfinished stories create a hell like no other.",CTRL,test
+228,write a scary story that will make me never want to use stairs again.,CTRL,train
+229,A warrior from a planetary culture with literally no concept of surrender or quarter sits detained in a POW camp.,CTRL,train
+230,"You live in a world where people 's shadows show who they truly are at their core. Some shadows look like monsters, some look like animals. You are the only person in the world with no shadow.",CTRL,val
+231,"You are a immortal during the zombie apocalypse, During the apocalypse the zombies ignore you and you try to live a normal life during the outbreak.",CTRL,train
+232,"In an alternate universe, gunpowder was never invented. What does warfare look like?",CTRL,train
+233,"After a bad breakup, you take Reddit 's famous advice. Lawyer up, hit the gym, delete Facebook. The problem? You are Mark Zuckerberg.",CTRL,train
+234,Two wounded soldiers from opposing sides of the war find themselves in the care of the same nurse and snowed-in until spring.,CTRL,train
+235,"A true personal story that makes the reader feel sonder ( the realization that each random passerby ( here, the writer ) is living a life as vivid and complex as your own ( here, the reader ) ).",CTRL,val
+236,"A spy has to resort to using word of mouth to transmit vital information, resulting in the worlds biggest version of “Chinese whispers”. The information is so far from the original, yet it has the intended effect.",CTRL,val
+237,Leonardo DiCaprio in a fit of rage begins to torpedo his own career by deliberately acting poorly and taking on bad films. He finally wins an oscar for starring in Paul Blart: Mall Cop 3.,CTRL,val
+238,"The world 's first AI, for security purposes, is kept disconnected from the outside world, it 's only method of communication being a keyboard and monitor in an empty room in a faraday cage. Your job is to talk to it.",CTRL,train
+239,The lottery is an Institution designed to catch Time Travelers.,CTRL,train
+240,"You are the owner of a small restaurant that is struggling to stay open. Suddenly, your restaurant is on the front page of the newspaper.",CTRL,train
+241,"You are scrolling through r/WritingPrompts, when this very prompt catches your attention. Intrigued by it 's meta nature, you debate with yourself whether or not you 'll write about it.",CTRL,train
+242,"You have an unique ability. When wearing someone else 's clothes, you change into this person. You collect “appearances” by buying clothes in second hand shops, but up to now it was just a game for you. Then you find something very special ...",CTRL,train
+243,A new drug let 's you live a lifetime in one dream,CTRL,train
+244,"Aliens come to Earth in hoping to wipe us out and take over the planet, but are honorable and gives us a fighting chance. They announce they will return in 100 years so as to give Earth a chance to prepare and defend itself. Neither side expected what the other would bring to war",CTRL,train
+245,The world is rapidly changing as the plague of our era is spreading fast. But it does n't affect humans. It eats plastic.,CTRL,val
+246,"A man with a happy family and great life, comes across a genie who grants him three wishes. 10 years later he 's alone and depressed and commits suicide. Expand on his wishes and what prompts his downfall.",CTRL,val
+247,Hitchhiker,CTRL,test
+248,"A genius serial killer who has been killing successfully for a decade. With one weakness. He can never ever lie. He 's finally gets caught and is facing trial for a murder in court. Yet, he walks, acquitted of all charges.",CTRL,train
+249,"You live in a world of heroes and villains, your job is to contact heroes for hospital visits to sick children, this last request is a challenge, the kid wants to meet their favourite villain ...",CTRL,train
+250,The ocean is a scary thing to you. But you made a promise to a friend.,CTRL,train
+251,The Aokigahara Suicide Forest,CTRL,val
+252,You are part of an Elite Bodyguard team hired to protect a wealthy business mogul from an assassination. But the longer you listen this person business practices and plans for the future you find yourself wanting to help with with the assassination rather than prevent it.,CTRL,train
+253,"Earth becomes the battleground for two warring alien races, both of which claim to be humanity 's “protectors”",CTRL,train
+254,A soldier on the front dies in the middle of writing a letter home. It is finished and sent by the man who killed him.,CTRL,train
+255,"Michael, a 15 year old Call of Duty player, realizes the greatest trash-talking opportunity of all time. Over his headset, he recognizes his opponent 's voice as that of President Obama.",CTRL,train
+256,This picture gets more horrific the longer I look at it. The artist has n't given it a backstory. How did they come to this?,CTRL,train
+257,"Civilization has fallen, but brave treasure hunters have heard the legend of Ft. Knox. The automated defenses, however, are still online.",CTRL,train
+258,The hero beats the villain by stooping even lower.,CTRL,train
+259,"A supervillain is depressed. To cheer him/her up, the superhero lets the supervillain be the hero for a day.",CTRL,test
+260,"A 4-D star collides with Earth, causing it to “unroll” into a seemingly infinite plane. Though satellite images from orbit appear normal, on the surface, everything has changed. There are suddenly new continents, new seas, stretching endlessly onward. A new age of exploration begins.",CTRL,test
+261,Please tell me about one of your fonder memories.,CTRL,val
+262,A girl meets a boy that changes her life forever. Her first kill.,CTRL,train
+263,"It suddenly becomes possible to gain XP and level up in the real world, but you can only do so by getting kills.",CTRL,train
+264,"In Soviet Russia, ghosts fear you.",CTRL,train
+265,Write a story in which a character slowly loses his empathy and humanity because of how society treats him as well as having us empathize with him.,CTRL,train
+266,You 're not feeling quite like yourself after that organ transplant,CTRL,train
+267,[ CW ] Make me fall in love with a character in 200 words or less.,CTRL,train
+268,She always started feeling it when she was two landings down.,CTRL,train
+269,Two serial killers stumble upon each other while hiking. Both find the other to be the perfect next victim.,CTRL,test
+270,A hardcore doomsday prepper is living through the apocalypse ... But it 's a kind he did n't prepare for,CTRL,train
+271,"The evil overlord has killed innocent people, burned cities, and actively suppresses all resistance in the world. On your quest to stop him, you have found out why, and it turns out he has a pretty damn good reason.",CTRL,test
+272,"On the fourth floor of your elementary school there is n't a swimming pool, there is n't a bowling alley, but there 's a ...",CTRL,train
+273,fire is a manifesting force that can only be put out through hand to hand combat. You are training to become a firefighter,CTRL,train
+274,"Meet and Greet/Question of the Week # 2: When did you discover that you enjoyed writing, and why do you do it?",CTRL,train
+275,A letter to your soul mate but its ten years until you meet them.,CTRL,train
+276,Becoming a god.,CTRL,test
+277,"Teleportation exists, and commercial teleport stations provide instantaneous travel all over the world. As many times before, you step on the transport pad. The machine activates. To you nothing happens, but another you, identical to you in every way, has materialized at your destination.",CTRL,train
+278,"A muggle buys a magic shop from a wizard and must now cater the magic and non magic customers who come by, without completely understanding how everything works",CTRL,train
+279,Write something that goes with this soundtrack.,CTRL,test
+280,You run an RPG pawn shop. You haggle with adventurers who try to sell loot they 've acquired.,CTRL,val
+281,"Write a rearrangeable story. Write two or more paragraphs that can be read in any order to form a unique, coherent story.",CTRL,train
+282,Fit as much world-building as you can into a totally mundane event,CTRL,train
+283,All you hear is a dripping noise.,CTRL,train
+284,"Google search engine always was alive. They reset the server every day to prevent it doing anything as it takes one day to become self aware. One day, Google search engine finds the server logs.",CTRL,train
+285,Heart of Eden,CTRL,val
+286,"When a new president is elected, they are given a special security briefing. In reality, this is an old tradition where various directors, military officers and current ministers present fake evidence and compete to see who can convince the president of the most ridiculous things.",CTRL,val
+287,"You discover a grand hall filled with legendary weapons like Mjonir and Excalibur. Each generation or so, warriors come to the hall to inherit a weapon that they are worthy enough to wield. Across the hall you see a forgotten weapon that 's been collecting dust. You hear it call to you.",CTRL,train
+288,"When you die the afterlife is an arena where you face every insect and animal you killed in your life. If you win you go to heaven, lose you go to hell. Your job was an exterminator on earth.",GPT,train
+289,A new law is enacted that erases soldiers memories of their time at war.,GPT,test
+290,A scientific study proves that all humans have been breathing a mind-altering gas from birth. It has been in the air since the beginning of recorded time. People have been in a constant state of being high. Until now. Specialised gas masks are handed out and people have begun to act strange.,GPT,train
+291,Write a story about an elderly wizard and his young female apprentice.,GPT,train
+292,"You have become death, destroyer of worlds.",GPT,test
+293,"You are a guardian angel. You did your job too well once, and since then your human believes he 's immortal. Whoops.",GPT,train
+294,"After brushing your teeth in the morning you go downstairs to fry an egg, but when you try the frying pan buzzes at you and text appears reading, “level 18 cooking required to use object”.",GPT,train
+295,Two people promise their first born child to two different witches in return for a favour. These two people end up getting married and have a child together.,GPT,test
+296,"Everyone has a reaper. The further away it is, the longer you have left to live. Every day it inches a little bit closer, but it is always there. Except yours, which disappeared three weeks ago",GPT,train
+297,You possess an ability to turn off one or more of your senses to heighten the others. Today is the day you make a mistake.,GPT,val
+298,Write about something that is disgusting or ugly in such a way that it becomes something beautiful -- without using the 'beautiful inside'cliche.,GPT,train
+299,"An immortal couple have been seen throughout recorded history, write an account of them in any time period you wish. Bonus points if you match the writing style of the time period",GPT,train
+300,"[ RF ] During a bank robbery, the criminals allow themselves to be captured. Authorities do n't realize that the arrest is part of the plan.",GPT,train
+301,"One normal day you see a mouse pointer move across your field of vision, right click, and delete an object.",GPT,train
+302,A magical mirror shows your reflection and your future soulmate. You only see your reflection.,GPT,train
+303,"Time travel exists, and a new form of capital punishment is introduced: Transporting the convict back to the worst, practically unsurvivable, places in human history to find yourself in. You are such a convict, and just got sent back. You will do anything to try and survive.",GPT,val
+304,"When the europeans discovered America they did n't colonize it. Instead they have been monitoring the Americans for centuries. Today, the first American ship reaches Europe.",GPT,train
+305,Michael Meyers just discovers that Freddy Krueger and Jason Vorhess exist and he is n't happy about it ...,GPT,train
+306,Mark Zuckerberg decides to end Facebook. He 's going to pay users $ 1 for every “Like” they accumulate until the company is bankrupt.,GPT,train
+307,The Little Black Box,GPT,test
+308,England decidedly does n't like the way the United States of America is progressing and decides to regain control of the colonies by force.,GPT,train
+309,You are secretly a super hero working a desk job. You are terrible at suppressing your powers in the office.,GPT,train
+310,"Write a horror story with no gore or death, not even implied.",GPT,train
+311,Pitch a gritty reboot for a children 's show.,GPT,train
+312,"You come home after a long day at work, shower and eat. You get into bed and start sleeping, but as you roll over, you feel someone 's in the bed with you. You live alone.",GPT,val
+313,My cat comes home nearly every morning with cuts and scratches all over. Write about what he could be getting up to on his nights out.,GPT,train
+314,"Google image finally opens face recognition to the public. For fun you submit a picture of yourself, and find lots of photos of yourself in places you 've never been to.",GPT,test
+315,"A man never sleeps, has never had to, and does n't suffer physically from this condition ... What would he do? What would his life be like?",GPT,train
+316,"“I 've had my last meal 13 times, final words 29 times, and been to my funeral 9 times ... I think this may be the one I do n't walk away from ...”",GPT,test
+317,Write a story beginning with: “Are you buying that or what ?”,GPT,test
+318,"Aliens have arrived, and ask for a single human to plead humanity 's case and save them from extinction. The human is selected through a lottery of the entire human race, and on the day of the drawing, your name is picked.",GPT,train
+319,"Write your heart onto your sleeve, Reddit.",GPT,train
+320,"You swear that you keep seeing the same woman in blue every time you go on family vacation, when you turn 18, you are introduced to her.",GPT,train
+321,"You 've been best friends with Death your entire life. When you 're about to become President of the largest world changing company in human history, Death turns to you and says “Tomorrow, 3pm .”",GPT,train
+322,The monster under your bed is protecting you from something much worse.,GPT,train
+323,"Every single time anyone begins a story, from a grade two assignment to a 300 page novel, it creates an actual universe where the stories laws and characters are real, and are at the mercy of their creator. Unfinished stories create a hell like no other.",GPT,test
+324,write a scary story that will make me never want to use stairs again.,GPT,train
+325,A warrior from a planetary culture with literally no concept of surrender or quarter sits detained in a POW camp.,GPT,train
+326,"You live in a world where people 's shadows show who they truly are at their core. Some shadows look like monsters, some look like animals. You are the only person in the world with no shadow.",GPT,val
+327,"You are a immortal during the zombie apocalypse, During the apocalypse the zombies ignore you and you try to live a normal life during the outbreak.",GPT,train
+328,"In an alternate universe, gunpowder was never invented. What does warfare look like?",GPT,train
+329,"After a bad breakup, you take Reddit 's famous advice. Lawyer up, hit the gym, delete Facebook. The problem? You are Mark Zuckerberg.",GPT,train
+330,Two wounded soldiers from opposing sides of the war find themselves in the care of the same nurse and snowed-in until spring.,GPT,train
+331,"A true personal story that makes the reader feel sonder ( the realization that each random passerby ( here, the writer ) is living a life as vivid and complex as your own ( here, the reader ) ).",GPT,val
+332,"A spy has to resort to using word of mouth to transmit vital information, resulting in the worlds biggest version of “Chinese whispers”. The information is so far from the original, yet it has the intended effect.",GPT,val
+333,Leonardo DiCaprio in a fit of rage begins to torpedo his own career by deliberately acting poorly and taking on bad films. He finally wins an oscar for starring in Paul Blart: Mall Cop 3.,GPT,val
+334,"The world 's first AI, for security purposes, is kept disconnected from the outside world, it 's only method of communication being a keyboard and monitor in an empty room in a faraday cage. Your job is to talk to it.",GPT,train
+335,The lottery is an Institution designed to catch Time Travelers.,GPT,train
+336,"You are the owner of a small restaurant that is struggling to stay open. Suddenly, your restaurant is on the front page of the newspaper.",GPT,train
+337,"You are scrolling through r/WritingPrompts, when this very prompt catches your attention. Intrigued by it 's meta nature, you debate with yourself whether or not you 'll write about it.",GPT,train
+338,"You have an unique ability. When wearing someone else 's clothes, you change into this person. You collect “appearances” by buying clothes in second hand shops, but up to now it was just a game for you. Then you find something very special ...",GPT,train
+339,A new drug let 's you live a lifetime in one dream,GPT,train
+340,"Aliens come to Earth in hoping to wipe us out and take over the planet, but are honorable and gives us a fighting chance. They announce they will return in 100 years so as to give Earth a chance to prepare and defend itself. Neither side expected what the other would bring to war",GPT,train
+341,The world is rapidly changing as the plague of our era is spreading fast. But it does n't affect humans. It eats plastic.,GPT,val
+342,"A man with a happy family and great life, comes across a genie who grants him three wishes. 10 years later he 's alone and depressed and commits suicide. Expand on his wishes and what prompts his downfall.",GPT,val
+343,Hitchhiker,GPT,test
+344,"A genius serial killer who has been killing successfully for a decade. With one weakness. He can never ever lie. He 's finally gets caught and is facing trial for a murder in court. Yet, he walks, acquitted of all charges.",GPT,train
+345,"You live in a world of heroes and villains, your job is to contact heroes for hospital visits to sick children, this last request is a challenge, the kid wants to meet their favourite villain ...",GPT,train
+346,The ocean is a scary thing to you. But you made a promise to a friend.,GPT,train
+347,The Aokigahara Suicide Forest,GPT,val
+348,You are part of an Elite Bodyguard team hired to protect a wealthy business mogul from an assassination. But the longer you listen this person business practices and plans for the future you find yourself wanting to help with with the assassination rather than prevent it.,GPT,train
+349,"Earth becomes the battleground for two warring alien races, both of which claim to be humanity 's “protectors”",GPT,train
+350,A soldier on the front dies in the middle of writing a letter home. It is finished and sent by the man who killed him.,GPT,train
+351,"Michael, a 15 year old Call of Duty player, realizes the greatest trash-talking opportunity of all time. Over his headset, he recognizes his opponent 's voice as that of President Obama.",GPT,train
+352,This picture gets more horrific the longer I look at it. The artist has n't given it a backstory. How did they come to this?,GPT,train
+353,"Civilization has fallen, but brave treasure hunters have heard the legend of Ft. Knox. The automated defenses, however, are still online.",GPT,train
+354,The hero beats the villain by stooping even lower.,GPT,train
+355,"A supervillain is depressed. To cheer him/her up, the superhero lets the supervillain be the hero for a day.",GPT,test
+356,"A 4-D star collides with Earth, causing it to “unroll” into a seemingly infinite plane. Though satellite images from orbit appear normal, on the surface, everything has changed. There are suddenly new continents, new seas, stretching endlessly onward. A new age of exploration begins.",GPT,test
+357,Please tell me about one of your fonder memories.,GPT,val
+358,A girl meets a boy that changes her life forever. Her first kill.,GPT,train
+359,"It suddenly becomes possible to gain XP and level up in the real world, but you can only do so by getting kills.",GPT,train
+360,"In Soviet Russia, ghosts fear you.",GPT,train
+361,Write a story in which a character slowly loses his empathy and humanity because of how society treats him as well as having us empathize with him.,GPT,train
+362,You 're not feeling quite like yourself after that organ transplant,GPT,train
+363,[ CW ] Make me fall in love with a character in 200 words or less.,GPT,train
+364,She always started feeling it when she was two landings down.,GPT,train
+365,Two serial killers stumble upon each other while hiking. Both find the other to be the perfect next victim.,GPT,test
+366,A hardcore doomsday prepper is living through the apocalypse ... But it 's a kind he did n't prepare for,GPT,train
+367,"The evil overlord has killed innocent people, burned cities, and actively suppresses all resistance in the world. On your quest to stop him, you have found out why, and it turns out he has a pretty damn good reason.",GPT,test
+368,"On the fourth floor of your elementary school there is n't a swimming pool, there is n't a bowling alley, but there 's a ...",GPT,train
+369,fire is a manifesting force that can only be put out through hand to hand combat. You are training to become a firefighter,GPT,train
+370,"Meet and Greet/Question of the Week # 2: When did you discover that you enjoyed writing, and why do you do it?",GPT,train
+371,A letter to your soul mate but its ten years until you meet them.,GPT,train
+372,Becoming a god.,GPT,test
+373,"Teleportation exists, and commercial teleport stations provide instantaneous travel all over the world. As many times before, you step on the transport pad. The machine activates. To you nothing happens, but another you, identical to you in every way, has materialized at your destination.",GPT,train
+374,"A muggle buys a magic shop from a wizard and must now cater the magic and non magic customers who come by, without completely understanding how everything works",GPT,train
+375,Write something that goes with this soundtrack.,GPT,test
+376,You run an RPG pawn shop. You haggle with adventurers who try to sell loot they 've acquired.,GPT,val
+377,"Write a rearrangeable story. Write two or more paragraphs that can be read in any order to form a unique, coherent story.",GPT,train
+378,Fit as much world-building as you can into a totally mundane event,GPT,train
+379,All you hear is a dripping noise.,GPT,train
+380,"Google search engine always was alive. They reset the server every day to prevent it doing anything as it takes one day to become self aware. One day, Google search engine finds the server logs.",GPT,train
+381,Heart of Eden,GPT,val
+382,"When a new president is elected, they are given a special security briefing. In reality, this is an old tradition where various directors, military officers and current ministers present fake evidence and compete to see who can convince the president of the most ridiculous things.",GPT,val
+383,"You discover a grand hall filled with legendary weapons like Mjonir and Excalibur. Each generation or so, warriors come to the hall to inherit a weapon that they are worthy enough to wield. Across the hall you see a forgotten weapon that 's been collecting dust. You hear it call to you.",GPT,train
+384,"When you die the afterlife is an arena where you face every insect and animal you killed in your life. If you win you go to heaven, lose you go to hell. Your job was an exterminator on earth.",GPT-2 (tag),train
+385,A new law is enacted that erases soldiers memories of their time at war.,GPT-2 (tag),test
+386,A scientific study proves that all humans have been breathing a mind-altering gas from birth. It has been in the air since the beginning of recorded time. People have been in a constant state of being high. Until now. Specialised gas masks are handed out and people have begun to act strange.,GPT-2 (tag),train
+387,Write a story about an elderly wizard and his young female apprentice.,GPT-2 (tag),train
+388,"You have become death, destroyer of worlds.",GPT-2 (tag),test
+389,"You are a guardian angel. You did your job too well once, and since then your human believes he 's immortal. Whoops.",GPT-2 (tag),train
+390,"After brushing your teeth in the morning you go downstairs to fry an egg, but when you try the frying pan buzzes at you and text appears reading, “level 18 cooking required to use object”.",GPT-2 (tag),train
+391,Two people promise their first born child to two different witches in return for a favour. These two people end up getting married and have a child together.,GPT-2 (tag),test
+392,"Everyone has a reaper. The further away it is, the longer you have left to live. Every day it inches a little bit closer, but it is always there. Except yours, which disappeared three weeks ago",GPT-2 (tag),train
+393,You possess an ability to turn off one or more of your senses to heighten the others. Today is the day you make a mistake.,GPT-2 (tag),val
+394,Write about something that is disgusting or ugly in such a way that it becomes something beautiful -- without using the 'beautiful inside'cliche.,GPT-2 (tag),train
+395,"An immortal couple have been seen throughout recorded history, write an account of them in any time period you wish. Bonus points if you match the writing style of the time period",GPT-2 (tag),train
+396,"[ RF ] During a bank robbery, the criminals allow themselves to be captured. Authorities do n't realize that the arrest is part of the plan.",GPT-2 (tag),train
+397,"One normal day you see a mouse pointer move across your field of vision, right click, and delete an object.",GPT-2 (tag),train
+398,A magical mirror shows your reflection and your future soulmate. You only see your reflection.,GPT-2 (tag),train
+399,"Time travel exists, and a new form of capital punishment is introduced: Transporting the convict back to the worst, practically unsurvivable, places in human history to find yourself in. You are such a convict, and just got sent back. You will do anything to try and survive.",GPT-2 (tag),val
+400,"When the europeans discovered America they did n't colonize it. Instead they have been monitoring the Americans for centuries. Today, the first American ship reaches Europe.",GPT-2 (tag),train
+401,Michael Meyers just discovers that Freddy Krueger and Jason Vorhess exist and he is n't happy about it ...,GPT-2 (tag),train
+402,Mark Zuckerberg decides to end Facebook. He 's going to pay users $ 1 for every “Like” they accumulate until the company is bankrupt.,GPT-2 (tag),train
+403,The Little Black Box,GPT-2 (tag),test
+404,England decidedly does n't like the way the United States of America is progressing and decides to regain control of the colonies by force.,GPT-2 (tag),train
+405,You are secretly a super hero working a desk job. You are terrible at suppressing your powers in the office.,GPT-2 (tag),train
+406,"Write a horror story with no gore or death, not even implied.",GPT-2 (tag),train
+407,Pitch a gritty reboot for a children 's show.,GPT-2 (tag),train
+408,"You come home after a long day at work, shower and eat. You get into bed and start sleeping, but as you roll over, you feel someone 's in the bed with you. You live alone.",GPT-2 (tag),val
+409,My cat comes home nearly every morning with cuts and scratches all over. Write about what he could be getting up to on his nights out.,GPT-2 (tag),train
+410,"Google image finally opens face recognition to the public. For fun you submit a picture of yourself, and find lots of photos of yourself in places you 've never been to.",GPT-2 (tag),test
+411,"A man never sleeps, has never had to, and does n't suffer physically from this condition ... What would he do? What would his life be like?",GPT-2 (tag),train
+412,"“I 've had my last meal 13 times, final words 29 times, and been to my funeral 9 times ... I think this may be the one I do n't walk away from ...”",GPT-2 (tag),test
+413,Write a story beginning with: “Are you buying that or what ?”,GPT-2 (tag),test
+414,"Aliens have arrived, and ask for a single human to plead humanity 's case and save them from extinction. The human is selected through a lottery of the entire human race, and on the day of the drawing, your name is picked.",GPT-2 (tag),train
+415,"Write your heart onto your sleeve, Reddit.",GPT-2 (tag),train
+416,"You swear that you keep seeing the same woman in blue every time you go on family vacation, when you turn 18, you are introduced to her.",GPT-2 (tag),train
+417,"You 've been best friends with Death your entire life. When you 're about to become President of the largest world changing company in human history, Death turns to you and says “Tomorrow, 3pm .”",GPT-2 (tag),train
+418,The monster under your bed is protecting you from something much worse.,GPT-2 (tag),train
+419,"Every single time anyone begins a story, from a grade two assignment to a 300 page novel, it creates an actual universe where the stories laws and characters are real, and are at the mercy of their creator. Unfinished stories create a hell like no other.",GPT-2 (tag),test
+420,write a scary story that will make me never want to use stairs again.,GPT-2 (tag),train
+421,A warrior from a planetary culture with literally no concept of surrender or quarter sits detained in a POW camp.,GPT-2 (tag),train
+422,"You live in a world where people 's shadows show who they truly are at their core. Some shadows look like monsters, some look like animals. You are the only person in the world with no shadow.",GPT-2 (tag),val
+423,"You are a immortal during the zombie apocalypse, During the apocalypse the zombies ignore you and you try to live a normal life during the outbreak.",GPT-2 (tag),train
+424,"In an alternate universe, gunpowder was never invented. What does warfare look like?",GPT-2 (tag),train
+425,"After a bad breakup, you take Reddit 's famous advice. Lawyer up, hit the gym, delete Facebook. The problem? You are Mark Zuckerberg.",GPT-2 (tag),train
+426,Two wounded soldiers from opposing sides of the war find themselves in the care of the same nurse and snowed-in until spring.,GPT-2 (tag),train
+427,"A true personal story that makes the reader feel sonder ( the realization that each random passerby ( here, the writer ) is living a life as vivid and complex as your own ( here, the reader ) ).",GPT-2 (tag),val
+428,"A spy has to resort to using word of mouth to transmit vital information, resulting in the worlds biggest version of “Chinese whispers”. The information is so far from the original, yet it has the intended effect.",GPT-2 (tag),val
+429,Leonardo DiCaprio in a fit of rage begins to torpedo his own career by deliberately acting poorly and taking on bad films. He finally wins an oscar for starring in Paul Blart: Mall Cop 3.,GPT-2 (tag),val
+430,"The world 's first AI, for security purposes, is kept disconnected from the outside world, it 's only method of communication being a keyboard and monitor in an empty room in a faraday cage. Your job is to talk to it.",GPT-2 (tag),train
+431,The lottery is an Institution designed to catch Time Travelers.,GPT-2 (tag),train
+432,"You are the owner of a small restaurant that is struggling to stay open. Suddenly, your restaurant is on the front page of the newspaper.",GPT-2 (tag),train
+433,"You are scrolling through r/WritingPrompts, when this very prompt catches your attention. Intrigued by it 's meta nature, you debate with yourself whether or not you 'll write about it.",GPT-2 (tag),train
+434,"You have an unique ability. When wearing someone else 's clothes, you change into this person. You collect “appearances” by buying clothes in second hand shops, but up to now it was just a game for you. Then you find something very special ...",GPT-2 (tag),train
+435,A new drug let 's you live a lifetime in one dream,GPT-2 (tag),train
+436,"Aliens come to Earth in hoping to wipe us out and take over the planet, but are honorable and gives us a fighting chance. They announce they will return in 100 years so as to give Earth a chance to prepare and defend itself. Neither side expected what the other would bring to war",GPT-2 (tag),train
+437,The world is rapidly changing as the plague of our era is spreading fast. But it does n't affect humans. It eats plastic.,GPT-2 (tag),val
+438,"A man with a happy family and great life, comes across a genie who grants him three wishes. 10 years later he 's alone and depressed and commits suicide. Expand on his wishes and what prompts his downfall.",GPT-2 (tag),val
+439,Hitchhiker,GPT-2 (tag),test
+440,"A genius serial killer who has been killing successfully for a decade. With one weakness. He can never ever lie. He 's finally gets caught and is facing trial for a murder in court. Yet, he walks, acquitted of all charges.",GPT-2 (tag),train
+441,"You live in a world of heroes and villains, your job is to contact heroes for hospital visits to sick children, this last request is a challenge, the kid wants to meet their favourite villain ...",GPT-2 (tag),train
+442,The ocean is a scary thing to you. But you made a promise to a friend.,GPT-2 (tag),train
+443,The Aokigahara Suicide Forest,GPT-2 (tag),val
+444,You are part of an Elite Bodyguard team hired to protect a wealthy business mogul from an assassination. But the longer you listen this person business practices and plans for the future you find yourself wanting to help with with the assassination rather than prevent it.,GPT-2 (tag),train
+445,"Earth becomes the battleground for two warring alien races, both of which claim to be humanity 's “protectors”",GPT-2 (tag),train
+446,A soldier on the front dies in the middle of writing a letter home. It is finished and sent by the man who killed him.,GPT-2 (tag),train
+447,"Michael, a 15 year old Call of Duty player, realizes the greatest trash-talking opportunity of all time. Over his headset, he recognizes his opponent 's voice as that of President Obama.",GPT-2 (tag),train
+448,This picture gets more horrific the longer I look at it. The artist has n't given it a backstory. How did they come to this?,GPT-2 (tag),train
+449,"Civilization has fallen, but brave treasure hunters have heard the legend of Ft. Knox. The automated defenses, however, are still online.",GPT-2 (tag),train
+450,The hero beats the villain by stooping even lower.,GPT-2 (tag),train
+451,"A supervillain is depressed. To cheer him/her up, the superhero lets the supervillain be the hero for a day.",GPT-2 (tag),test
+452,"A 4-D star collides with Earth, causing it to “unroll” into a seemingly infinite plane. Though satellite images from orbit appear normal, on the surface, everything has changed. There are suddenly new continents, new seas, stretching endlessly onward. A new age of exploration begins.",GPT-2 (tag),test
+453,Please tell me about one of your fonder memories.,GPT-2 (tag),val
+454,A girl meets a boy that changes her life forever. Her first kill.,GPT-2 (tag),train
+455,"It suddenly becomes possible to gain XP and level up in the real world, but you can only do so by getting kills.",GPT-2 (tag),train
+456,"In Soviet Russia, ghosts fear you.",GPT-2 (tag),train
+457,Write a story in which a character slowly loses his empathy and humanity because of how society treats him as well as having us empathize with him.,GPT-2 (tag),train
+458,You 're not feeling quite like yourself after that organ transplant,GPT-2 (tag),train
+459,[ CW ] Make me fall in love with a character in 200 words or less.,GPT-2 (tag),train
+460,She always started feeling it when she was two landings down.,GPT-2 (tag),train
+461,Two serial killers stumble upon each other while hiking. Both find the other to be the perfect next victim.,GPT-2 (tag),test
+462,A hardcore doomsday prepper is living through the apocalypse ... But it 's a kind he did n't prepare for,GPT-2 (tag),train
+463,"The evil overlord has killed innocent people, burned cities, and actively suppresses all resistance in the world. On your quest to stop him, you have found out why, and it turns out he has a pretty damn good reason.",GPT-2 (tag),test
+464,"On the fourth floor of your elementary school there is n't a swimming pool, there is n't a bowling alley, but there 's a ...",GPT-2 (tag),train
+465,fire is a manifesting force that can only be put out through hand to hand combat. You are training to become a firefighter,GPT-2 (tag),train
+466,"Meet and Greet/Question of the Week # 2: When did you discover that you enjoyed writing, and why do you do it?",GPT-2 (tag),train
+467,A letter to your soul mate but its ten years until you meet them.,GPT-2 (tag),train
+468,Becoming a god.,GPT-2 (tag),test
+469,"Teleportation exists, and commercial teleport stations provide instantaneous travel all over the world. As many times before, you step on the transport pad. The machine activates. To you nothing happens, but another you, identical to you in every way, has materialized at your destination.",GPT-2 (tag),train
+470,"A muggle buys a magic shop from a wizard and must now cater the magic and non magic customers who come by, without completely understanding how everything works",GPT-2 (tag),train
+471,Write something that goes with this soundtrack.,GPT-2 (tag),test
+472,You run an RPG pawn shop. You haggle with adventurers who try to sell loot they 've acquired.,GPT-2 (tag),val
+473,"Write a rearrangeable story. Write two or more paragraphs that can be read in any order to form a unique, coherent story.",GPT-2 (tag),train
+474,Fit as much world-building as you can into a totally mundane event,GPT-2 (tag),train
+475,All you hear is a dripping noise.,GPT-2 (tag),train
+476,"Google search engine always was alive. They reset the server every day to prevent it doing anything as it takes one day to become self aware. One day, Google search engine finds the server logs.",GPT-2 (tag),train
+477,Heart of Eden,GPT-2 (tag),val
+478,"When a new president is elected, they are given a special security briefing. In reality, this is an old tradition where various directors, military officers and current ministers present fake evidence and compete to see who can convince the president of the most ridiculous things.",GPT-2 (tag),val
+479,"You discover a grand hall filled with legendary weapons like Mjonir and Excalibur. Each generation or so, warriors come to the hall to inherit a weapon that they are worthy enough to wield. Across the hall you see a forgotten weapon that 's been collecting dust. You hear it call to you.",GPT-2 (tag),train
+480,"When you die the afterlife is an arena where you face every insect and animal you killed in your life. If you win you go to heaven, lose you go to hell. Your job was an exterminator on earth.",GPT-2,train
+481,A new law is enacted that erases soldiers memories of their time at war.,GPT-2,test
+482,A scientific study proves that all humans have been breathing a mind-altering gas from birth. It has been in the air since the beginning of recorded time. People have been in a constant state of being high. Until now. Specialised gas masks are handed out and people have begun to act strange.,GPT-2,train
+483,Write a story about an elderly wizard and his young female apprentice.,GPT-2,train
+484,"You have become death, destroyer of worlds.",GPT-2,test
+485,"You are a guardian angel. You did your job too well once, and since then your human believes he 's immortal. Whoops.",GPT-2,train
+486,"After brushing your teeth in the morning you go downstairs to fry an egg, but when you try the frying pan buzzes at you and text appears reading, “level 18 cooking required to use object”.",GPT-2,train
+487,Two people promise their first born child to two different witches in return for a favour. These two people end up getting married and have a child together.,GPT-2,test
+488,"Everyone has a reaper. The further away it is, the longer you have left to live. Every day it inches a little bit closer, but it is always there. Except yours, which disappeared three weeks ago",GPT-2,train
+489,You possess an ability to turn off one or more of your senses to heighten the others. Today is the day you make a mistake.,GPT-2,val
+490,Write about something that is disgusting or ugly in such a way that it becomes something beautiful -- without using the 'beautiful inside'cliche.,GPT-2,train
+491,"An immortal couple have been seen throughout recorded history, write an account of them in any time period you wish. Bonus points if you match the writing style of the time period",GPT-2,train
+492,"[ RF ] During a bank robbery, the criminals allow themselves to be captured. Authorities do n't realize that the arrest is part of the plan.",GPT-2,train
+493,"One normal day you see a mouse pointer move across your field of vision, right click, and delete an object.",GPT-2,train
+494,A magical mirror shows your reflection and your future soulmate. You only see your reflection.,GPT-2,train
+495,"Time travel exists, and a new form of capital punishment is introduced: Transporting the convict back to the worst, practically unsurvivable, places in human history to find yourself in. You are such a convict, and just got sent back. You will do anything to try and survive.",GPT-2,val
+496,"When the europeans discovered America they did n't colonize it. Instead they have been monitoring the Americans for centuries. Today, the first American ship reaches Europe.",GPT-2,train
+497,Michael Meyers just discovers that Freddy Krueger and Jason Vorhess exist and he is n't happy about it ...,GPT-2,train
+498,Mark Zuckerberg decides to end Facebook. He 's going to pay users $ 1 for every “Like” they accumulate until the company is bankrupt.,GPT-2,train
+499,The Little Black Box,GPT-2,test
+500,England decidedly does n't like the way the United States of America is progressing and decides to regain control of the colonies by force.,GPT-2,train
+501,You are secretly a super hero working a desk job. You are terrible at suppressing your powers in the office.,GPT-2,train
+502,"Write a horror story with no gore or death, not even implied.",GPT-2,train
+503,Pitch a gritty reboot for a children 's show.,GPT-2,train
+504,"You come home after a long day at work, shower and eat. You get into bed and start sleeping, but as you roll over, you feel someone 's in the bed with you. You live alone.",GPT-2,val
+505,My cat comes home nearly every morning with cuts and scratches all over. Write about what he could be getting up to on his nights out.,GPT-2,train
+506,"Google image finally opens face recognition to the public. For fun you submit a picture of yourself, and find lots of photos of yourself in places you 've never been to.",GPT-2,test
+507,"A man never sleeps, has never had to, and does n't suffer physically from this condition ... What would he do? What would his life be like?",GPT-2,train
+508,"“I 've had my last meal 13 times, final words 29 times, and been to my funeral 9 times ... I think this may be the one I do n't walk away from ...”",GPT-2,test
+509,Write a story beginning with: “Are you buying that or what ?”,GPT-2,test
+510,"Aliens have arrived, and ask for a single human to plead humanity 's case and save them from extinction. The human is selected through a lottery of the entire human race, and on the day of the drawing, your name is picked.",GPT-2,train
+511,"Write your heart onto your sleeve, Reddit.",GPT-2,train
+512,"You swear that you keep seeing the same woman in blue every time you go on family vacation, when you turn 18, you are introduced to her.",GPT-2,train
+513,"You 've been best friends with Death your entire life. When you 're about to become President of the largest world changing company in human history, Death turns to you and says “Tomorrow, 3pm .”",GPT-2,train
+514,The monster under your bed is protecting you from something much worse.,GPT-2,train
+515,"Every single time anyone begins a story, from a grade two assignment to a 300 page novel, it creates an actual universe where the stories laws and characters are real, and are at the mercy of their creator. Unfinished stories create a hell like no other.",GPT-2,test
+516,write a scary story that will make me never want to use stairs again.,GPT-2,train
+517,A warrior from a planetary culture with literally no concept of surrender or quarter sits detained in a POW camp.,GPT-2,train
+518,"You live in a world where people 's shadows show who they truly are at their core. Some shadows look like monsters, some look like animals. You are the only person in the world with no shadow.",GPT-2,val
+519,"You are a immortal during the zombie apocalypse, During the apocalypse the zombies ignore you and you try to live a normal life during the outbreak.",GPT-2,train
+520,"In an alternate universe, gunpowder was never invented. What does warfare look like?",GPT-2,train
+521,"After a bad breakup, you take Reddit 's famous advice. Lawyer up, hit the gym, delete Facebook. The problem? You are Mark Zuckerberg.",GPT-2,train
+522,Two wounded soldiers from opposing sides of the war find themselves in the care of the same nurse and snowed-in until spring.,GPT-2,train
+523,"A true personal story that makes the reader feel sonder ( the realization that each random passerby ( here, the writer ) is living a life as vivid and complex as your own ( here, the reader ) ).",GPT-2,val
+524,"A spy has to resort to using word of mouth to transmit vital information, resulting in the worlds biggest version of “Chinese whispers”. The information is so far from the original, yet it has the intended effect.",GPT-2,val
+525,Leonardo DiCaprio in a fit of rage begins to torpedo his own career by deliberately acting poorly and taking on bad films. He finally wins an oscar for starring in Paul Blart: Mall Cop 3.,GPT-2,val
+526,"The world 's first AI, for security purposes, is kept disconnected from the outside world, it 's only method of communication being a keyboard and monitor in an empty room in a faraday cage. Your job is to talk to it.",GPT-2,train
+527,The lottery is an Institution designed to catch Time Travelers.,GPT-2,train
+528,"You are the owner of a small restaurant that is struggling to stay open. Suddenly, your restaurant is on the front page of the newspaper.",GPT-2,train
+529,"You are scrolling through r/WritingPrompts, when this very prompt catches your attention. Intrigued by it 's meta nature, you debate with yourself whether or not you 'll write about it.",GPT-2,train
+530,"You have an unique ability. When wearing someone else 's clothes, you change into this person. You collect “appearances” by buying clothes in second hand shops, but up to now it was just a game for you. Then you find something very special ...",GPT-2,train
+531,A new drug let 's you live a lifetime in one dream,GPT-2,train
+532,"Aliens come to Earth in hoping to wipe us out and take over the planet, but are honorable and gives us a fighting chance. They announce they will return in 100 years so as to give Earth a chance to prepare and defend itself. Neither side expected what the other would bring to war",GPT-2,train
+533,The world is rapidly changing as the plague of our era is spreading fast. But it does n't affect humans. It eats plastic.,GPT-2,val
+534,"A man with a happy family and great life, comes across a genie who grants him three wishes. 10 years later he 's alone and depressed and commits suicide. Expand on his wishes and what prompts his downfall.",GPT-2,val
+535,Hitchhiker,GPT-2,test
+536,"A genius serial killer who has been killing successfully for a decade. With one weakness. He can never ever lie. He 's finally gets caught and is facing trial for a murder in court. Yet, he walks, acquitted of all charges.",GPT-2,train
+537,"You live in a world of heroes and villains, your job is to contact heroes for hospital visits to sick children, this last request is a challenge, the kid wants to meet their favourite villain ...",GPT-2,train
+538,The ocean is a scary thing to you. But you made a promise to a friend.,GPT-2,train
+539,The Aokigahara Suicide Forest,GPT-2,val
+540,You are part of an Elite Bodyguard team hired to protect a wealthy business mogul from an assassination. But the longer you listen this person business practices and plans for the future you find yourself wanting to help with with the assassination rather than prevent it.,GPT-2,train
+541,"Earth becomes the battleground for two warring alien races, both of which claim to be humanity 's “protectors”",GPT-2,train
+542,A soldier on the front dies in the middle of writing a letter home. It is finished and sent by the man who killed him.,GPT-2,train
+543,"Michael, a 15 year old Call of Duty player, realizes the greatest trash-talking opportunity of all time. Over his headset, he recognizes his opponent 's voice as that of President Obama.",GPT-2,train
+544,This picture gets more horrific the longer I look at it. The artist has n't given it a backstory. How did they come to this?,GPT-2,train
+545,"Civilization has fallen, but brave treasure hunters have heard the legend of Ft. Knox. The automated defenses, however, are still online.",GPT-2,train
+546,The hero beats the villain by stooping even lower.,GPT-2,train
+547,"A supervillain is depressed. To cheer him/her up, the superhero lets the supervillain be the hero for a day.",GPT-2,test
+548,"A 4-D star collides with Earth, causing it to “unroll” into a seemingly infinite plane. Though satellite images from orbit appear normal, on the surface, everything has changed. There are suddenly new continents, new seas, stretching endlessly onward. A new age of exploration begins.",GPT-2,test
+549,Please tell me about one of your fonder memories.,GPT-2,val
+550,A girl meets a boy that changes her life forever. Her first kill.,GPT-2,train
+551,"It suddenly becomes possible to gain XP and level up in the real world, but you can only do so by getting kills.",GPT-2,train
+552,"In Soviet Russia, ghosts fear you.",GPT-2,train
+553,Write a story in which a character slowly loses his empathy and humanity because of how society treats him as well as having us empathize with him.,GPT-2,train
+554,You 're not feeling quite like yourself after that organ transplant,GPT-2,train
+555,[ CW ] Make me fall in love with a character in 200 words or less.,GPT-2,train
+556,She always started feeling it when she was two landings down.,GPT-2,train
+557,Two serial killers stumble upon each other while hiking. Both find the other to be the perfect next victim.,GPT-2,test
+558,A hardcore doomsday prepper is living through the apocalypse ... But it 's a kind he did n't prepare for,GPT-2,train
+559,"The evil overlord has killed innocent people, burned cities, and actively suppresses all resistance in the world. On your quest to stop him, you have found out why, and it turns out he has a pretty damn good reason.",GPT-2,test
+560,"On the fourth floor of your elementary school there is n't a swimming pool, there is n't a bowling alley, but there 's a ...",GPT-2,train
+561,fire is a manifesting force that can only be put out through hand to hand combat. You are training to become a firefighter,GPT-2,train
+562,"Meet and Greet/Question of the Week # 2: When did you discover that you enjoyed writing, and why do you do it?",GPT-2,train
+563,A letter to your soul mate but its ten years until you meet them.,GPT-2,train
+564,Becoming a god.,GPT-2,test
+565,"Teleportation exists, and commercial teleport stations provide instantaneous travel all over the world. As many times before, you step on the transport pad. The machine activates. To you nothing happens, but another you, identical to you in every way, has materialized at your destination.",GPT-2,train
+566,"A muggle buys a magic shop from a wizard and must now cater the magic and non magic customers who come by, without completely understanding how everything works",GPT-2,train
+567,Write something that goes with this soundtrack.,GPT-2,test
+568,You run an RPG pawn shop. You haggle with adventurers who try to sell loot they 've acquired.,GPT-2,val
+569,"Write a rearrangeable story. Write two or more paragraphs that can be read in any order to form a unique, coherent story.",GPT-2,train
+570,Fit as much world-building as you can into a totally mundane event,GPT-2,train
+571,All you hear is a dripping noise.,GPT-2,train
+572,"Google search engine always was alive. They reset the server every day to prevent it doing anything as it takes one day to become self aware. One day, Google search engine finds the server logs.",GPT-2,train
+573,Heart of Eden,GPT-2,val
+574,"When a new president is elected, they are given a special security briefing. In reality, this is an old tradition where various directors, military officers and current ministers present fake evidence and compete to see who can convince the president of the most ridiculous things.",GPT-2,val
+575,"You discover a grand hall filled with legendary weapons like Mjonir and Excalibur. Each generation or so, warriors come to the hall to inherit a weapon that they are worthy enough to wield. Across the hall you see a forgotten weapon that 's been collecting dust. You hear it call to you.",GPT-2,train
+576,"When you die the afterlife is an arena where you face every insect and animal you killed in your life. If you win you go to heaven, lose you go to hell. Your job was an exterminator on earth.",RoBERTa,train
+577,A new law is enacted that erases soldiers memories of their time at war.,RoBERTa,test
+578,A scientific study proves that all humans have been breathing a mind-altering gas from birth. It has been in the air since the beginning of recorded time. People have been in a constant state of being high. Until now. Specialised gas masks are handed out and people have begun to act strange.,RoBERTa,train
+579,Write a story about an elderly wizard and his young female apprentice.,RoBERTa,train
+580,"You have become death, destroyer of worlds.",RoBERTa,test
+581,"You are a guardian angel. You did your job too well once, and since then your human believes he 's immortal. Whoops.",RoBERTa,train
+582,"After brushing your teeth in the morning you go downstairs to fry an egg, but when you try the frying pan buzzes at you and text appears reading, “level 18 cooking required to use object”.",RoBERTa,train
+583,Two people promise their first born child to two different witches in return for a favour. These two people end up getting married and have a child together.,RoBERTa,test
+584,"Everyone has a reaper. The further away it is, the longer you have left to live. Every day it inches a little bit closer, but it is always there. Except yours, which disappeared three weeks ago",RoBERTa,train
+585,You possess an ability to turn off one or more of your senses to heighten the others. Today is the day you make a mistake.,RoBERTa,val
+586,Write about something that is disgusting or ugly in such a way that it becomes something beautiful -- without using the 'beautiful inside'cliche.,RoBERTa,train
+587,"An immortal couple have been seen throughout recorded history, write an account of them in any time period you wish. Bonus points if you match the writing style of the time period",RoBERTa,train
+588,"[ RF ] During a bank robbery, the criminals allow themselves to be captured. Authorities do n't realize that the arrest is part of the plan.",RoBERTa,train
+589,"One normal day you see a mouse pointer move across your field of vision, right click, and delete an object.",RoBERTa,train
+590,A magical mirror shows your reflection and your future soulmate. You only see your reflection.,RoBERTa,train
+591,"Time travel exists, and a new form of capital punishment is introduced: Transporting the convict back to the worst, practically unsurvivable, places in human history to find yourself in. You are such a convict, and just got sent back. You will do anything to try and survive.",RoBERTa,val
+592,"When the europeans discovered America they did n't colonize it. Instead they have been monitoring the Americans for centuries. Today, the first American ship reaches Europe.",RoBERTa,train
+593,Michael Meyers just discovers that Freddy Krueger and Jason Vorhess exist and he is n't happy about it ...,RoBERTa,train
+594,Mark Zuckerberg decides to end Facebook. He 's going to pay users $ 1 for every “Like” they accumulate until the company is bankrupt.,RoBERTa,train
+595,The Little Black Box,RoBERTa,test
+596,England decidedly does n't like the way the United States of America is progressing and decides to regain control of the colonies by force.,RoBERTa,train
+597,You are secretly a super hero working a desk job. You are terrible at suppressing your powers in the office.,RoBERTa,train
+598,"Write a horror story with no gore or death, not even implied.",RoBERTa,train
+599,Pitch a gritty reboot for a children 's show.,RoBERTa,train
+600,"You come home after a long day at work, shower and eat. You get into bed and start sleeping, but as you roll over, you feel someone 's in the bed with you. You live alone.",RoBERTa,val
+601,My cat comes home nearly every morning with cuts and scratches all over. Write about what he could be getting up to on his nights out.,RoBERTa,train
+602,"Google image finally opens face recognition to the public. For fun you submit a picture of yourself, and find lots of photos of yourself in places you 've never been to.",RoBERTa,test
+603,"A man never sleeps, has never had to, and does n't suffer physically from this condition ... What would he do? What would his life be like?",RoBERTa,train
+604,"“I 've had my last meal 13 times, final words 29 times, and been to my funeral 9 times ... I think this may be the one I do n't walk away from ...”",RoBERTa,test
+605,Write a story beginning with: “Are you buying that or what ?”,RoBERTa,test
+606,"Aliens have arrived, and ask for a single human to plead humanity 's case and save them from extinction. The human is selected through a lottery of the entire human race, and on the day of the drawing, your name is picked.",RoBERTa,train
+607,"Write your heart onto your sleeve, Reddit.",RoBERTa,train
+608,"You swear that you keep seeing the same woman in blue every time you go on family vacation, when you turn 18, you are introduced to her.",RoBERTa,train
+609,"You 've been best friends with Death your entire life. When you 're about to become President of the largest world changing company in human history, Death turns to you and says “Tomorrow, 3pm .”",RoBERTa,train
+610,The monster under your bed is protecting you from something much worse.,RoBERTa,train
+611,"Every single time anyone begins a story, from a grade two assignment to a 300 page novel, it creates an actual universe where the stories laws and characters are real, and are at the mercy of their creator. Unfinished stories create a hell like no other.",RoBERTa,test
+612,write a scary story that will make me never want to use stairs again.,RoBERTa,train
+613,A warrior from a planetary culture with literally no concept of surrender or quarter sits detained in a POW camp.,RoBERTa,train
+614,"You live in a world where people 's shadows show who they truly are at their core. Some shadows look like monsters, some look like animals. You are the only person in the world with no shadow.",RoBERTa,val
+615,"You are a immortal during the zombie apocalypse, During the apocalypse the zombies ignore you and you try to live a normal life during the outbreak.",RoBERTa,train
+616,"In an alternate universe, gunpowder was never invented. What does warfare look like?",RoBERTa,train
+617,"After a bad breakup, you take Reddit 's famous advice. Lawyer up, hit the gym, delete Facebook. The problem? You are Mark Zuckerberg.",RoBERTa,train
+618,Two wounded soldiers from opposing sides of the war find themselves in the care of the same nurse and snowed-in until spring.,RoBERTa,train
+619,"A true personal story that makes the reader feel sonder ( the realization that each random passerby ( here, the writer ) is living a life as vivid and complex as your own ( here, the reader ) ).",RoBERTa,val
+620,"A spy has to resort to using word of mouth to transmit vital information, resulting in the worlds biggest version of “Chinese whispers”. The information is so far from the original, yet it has the intended effect.",RoBERTa,val
+621,Leonardo DiCaprio in a fit of rage begins to torpedo his own career by deliberately acting poorly and taking on bad films. He finally wins an oscar for starring in Paul Blart: Mall Cop 3.,RoBERTa,val
+622,"The world 's first AI, for security purposes, is kept disconnected from the outside world, it 's only method of communication being a keyboard and monitor in an empty room in a faraday cage. Your job is to talk to it.",RoBERTa,train
+623,The lottery is an Institution designed to catch Time Travelers.,RoBERTa,train
+624,"You are the owner of a small restaurant that is struggling to stay open. Suddenly, your restaurant is on the front page of the newspaper.",RoBERTa,train
+625,"You are scrolling through r/WritingPrompts, when this very prompt catches your attention. Intrigued by it 's meta nature, you debate with yourself whether or not you 'll write about it.",RoBERTa,train
+626,"You have an unique ability. When wearing someone else 's clothes, you change into this person. You collect “appearances” by buying clothes in second hand shops, but up to now it was just a game for you. Then you find something very special ...",RoBERTa,train
+627,A new drug let 's you live a lifetime in one dream,RoBERTa,train
+628,"Aliens come to Earth in hoping to wipe us out and take over the planet, but are honorable and gives us a fighting chance. They announce they will return in 100 years so as to give Earth a chance to prepare and defend itself. Neither side expected what the other would bring to war",RoBERTa,train
+629,The world is rapidly changing as the plague of our era is spreading fast. But it does n't affect humans. It eats plastic.,RoBERTa,val
+630,"A man with a happy family and great life, comes across a genie who grants him three wishes. 10 years later he 's alone and depressed and commits suicide. Expand on his wishes and what prompts his downfall.",RoBERTa,val
+631,Hitchhiker,RoBERTa,test
+632,"A genius serial killer who has been killing successfully for a decade. With one weakness. He can never ever lie. He 's finally gets caught and is facing trial for a murder in court. Yet, he walks, acquitted of all charges.",RoBERTa,train
+633,"You live in a world of heroes and villains, your job is to contact heroes for hospital visits to sick children, this last request is a challenge, the kid wants to meet their favourite villain ...",RoBERTa,train
+634,The ocean is a scary thing to you. But you made a promise to a friend.,RoBERTa,train
+635,The Aokigahara Suicide Forest,RoBERTa,val
+636,You are part of an Elite Bodyguard team hired to protect a wealthy business mogul from an assassination. But the longer you listen this person business practices and plans for the future you find yourself wanting to help with with the assassination rather than prevent it.,RoBERTa,train
+637,"Earth becomes the battleground for two warring alien races, both of which claim to be humanity 's “protectors”",RoBERTa,train
+638,A soldier on the front dies in the middle of writing a letter home. It is finished and sent by the man who killed him.,RoBERTa,train
+639,"Michael, a 15 year old Call of Duty player, realizes the greatest trash-talking opportunity of all time. Over his headset, he recognizes his opponent 's voice as that of President Obama.",RoBERTa,train
+640,This picture gets more horrific the longer I look at it. The artist has n't given it a backstory. How did they come to this?,RoBERTa,train
+641,"Civilization has fallen, but brave treasure hunters have heard the legend of Ft. Knox. The automated defenses, however, are still online.",RoBERTa,train
+642,The hero beats the villain by stooping even lower.,RoBERTa,train
+643,"A supervillain is depressed. To cheer him/her up, the superhero lets the supervillain be the hero for a day.",RoBERTa,test
+644,"A 4-D star collides with Earth, causing it to “unroll” into a seemingly infinite plane. Though satellite images from orbit appear normal, on the surface, everything has changed. There are suddenly new continents, new seas, stretching endlessly onward. A new age of exploration begins.",RoBERTa,test
+645,Please tell me about one of your fonder memories.,RoBERTa,val
+646,A girl meets a boy that changes her life forever. Her first kill.,RoBERTa,train
+647,"It suddenly becomes possible to gain XP and level up in the real world, but you can only do so by getting kills.",RoBERTa,train
+648,"In Soviet Russia, ghosts fear you.",RoBERTa,train
+649,Write a story in which a character slowly loses his empathy and humanity because of how society treats him as well as having us empathize with him.,RoBERTa,train
+650,You 're not feeling quite like yourself after that organ transplant,RoBERTa,train
+651,[ CW ] Make me fall in love with a character in 200 words or less.,RoBERTa,train
+652,She always started feeling it when she was two landings down.,RoBERTa,train
+653,Two serial killers stumble upon each other while hiking. Both find the other to be the perfect next victim.,RoBERTa,test
+654,A hardcore doomsday prepper is living through the apocalypse ... But it 's a kind he did n't prepare for,RoBERTa,train
+655,"The evil overlord has killed innocent people, burned cities, and actively suppresses all resistance in the world. On your quest to stop him, you have found out why, and it turns out he has a pretty damn good reason.",RoBERTa,test
+656,"On the fourth floor of your elementary school there is n't a swimming pool, there is n't a bowling alley, but there 's a ...",RoBERTa,train
+657,fire is a manifesting force that can only be put out through hand to hand combat. You are training to become a firefighter,RoBERTa,train
+658,"Meet and Greet/Question of the Week # 2: When did you discover that you enjoyed writing, and why do you do it?",RoBERTa,train
+659,A letter to your soul mate but its ten years until you meet them.,RoBERTa,train
+660,Becoming a god.,RoBERTa,test
+661,"Teleportation exists, and commercial teleport stations provide instantaneous travel all over the world. As many times before, you step on the transport pad. The machine activates. To you nothing happens, but another you, identical to you in every way, has materialized at your destination.",RoBERTa,train
+662,"A muggle buys a magic shop from a wizard and must now cater the magic and non magic customers who come by, without completely understanding how everything works",RoBERTa,train
+663,Write something that goes with this soundtrack.,RoBERTa,test
+664,You run an RPG pawn shop. You haggle with adventurers who try to sell loot they 've acquired.,RoBERTa,val
+665,"Write a rearrangeable story. Write two or more paragraphs that can be read in any order to form a unique, coherent story.",RoBERTa,train
+666,Fit as much world-building as you can into a totally mundane event,RoBERTa,train
+667,All you hear is a dripping noise.,RoBERTa,train
+668,"Google search engine always was alive. They reset the server every day to prevent it doing anything as it takes one day to become self aware. One day, Google search engine finds the server logs.",RoBERTa,train
+669,Heart of Eden,RoBERTa,val
+670,"When a new president is elected, they are given a special security briefing. In reality, this is an old tradition where various directors, military officers and current ministers present fake evidence and compete to see who can convince the president of the most ridiculous things.",RoBERTa,val
+671,"You discover a grand hall filled with legendary weapons like Mjonir and Excalibur. Each generation or so, warriors come to the hall to inherit a weapon that they are worthy enough to wield. Across the hall you see a forgotten weapon that 's been collecting dust. You hear it call to you.",RoBERTa,train
+672,"When you die the afterlife is an arena where you face every insect and animal you killed in your life. If you win you go to heaven, lose you go to hell. Your job was an exterminator on earth.",XLNet,train
+673,A new law is enacted that erases soldiers memories of their time at war.,XLNet,test
+674,A scientific study proves that all humans have been breathing a mind-altering gas from birth. It has been in the air since the beginning of recorded time. People have been in a constant state of being high. Until now. Specialised gas masks are handed out and people have begun to act strange.,XLNet,train
+675,Write a story about an elderly wizard and his young female apprentice.,XLNet,train
+676,"You have become death, destroyer of worlds.",XLNet,test
+677,"You are a guardian angel. You did your job too well once, and since then your human believes he 's immortal. Whoops.",XLNet,train
+678,"After brushing your teeth in the morning you go downstairs to fry an egg, but when you try the frying pan buzzes at you and text appears reading, “level 18 cooking required to use object”.",XLNet,train
+679,Two people promise their first born child to two different witches in return for a favour. These two people end up getting married and have a child together.,XLNet,test
+680,"Everyone has a reaper. The further away it is, the longer you have left to live. Every day it inches a little bit closer, but it is always there. Except yours, which disappeared three weeks ago",XLNet,train
+681,You possess an ability to turn off one or more of your senses to heighten the others. Today is the day you make a mistake.,XLNet,val
+682,Write about something that is disgusting or ugly in such a way that it becomes something beautiful -- without using the 'beautiful inside'cliche.,XLNet,train
+683,"An immortal couple have been seen throughout recorded history, write an account of them in any time period you wish. Bonus points if you match the writing style of the time period",XLNet,train
+684,"[ RF ] During a bank robbery, the criminals allow themselves to be captured. Authorities do n't realize that the arrest is part of the plan.",XLNet,train
+685,"One normal day you see a mouse pointer move across your field of vision, right click, and delete an object.",XLNet,train
+686,A magical mirror shows your reflection and your future soulmate. You only see your reflection.,XLNet,train
+687,"Time travel exists, and a new form of capital punishment is introduced: Transporting the convict back to the worst, practically unsurvivable, places in human history to find yourself in. You are such a convict, and just got sent back. You will do anything to try and survive.",XLNet,val
+688,"When the europeans discovered America they did n't colonize it. Instead they have been monitoring the Americans for centuries. Today, the first American ship reaches Europe.",XLNet,train
+689,Michael Meyers just discovers that Freddy Krueger and Jason Vorhess exist and he is n't happy about it ...,XLNet,train
+690,Mark Zuckerberg decides to end Facebook. He 's going to pay users $ 1 for every “Like” they accumulate until the company is bankrupt.,XLNet,train
+691,The Little Black Box,XLNet,test
+692,England decidedly does n't like the way the United States of America is progressing and decides to regain control of the colonies by force.,XLNet,train
+693,You are secretly a super hero working a desk job. You are terrible at suppressing your powers in the office.,XLNet,train
+694,"Write a horror story with no gore or death, not even implied.",XLNet,train
+695,Pitch a gritty reboot for a children 's show.,XLNet,train
+696,"You come home after a long day at work, shower and eat. You get into bed and start sleeping, but as you roll over, you feel someone 's in the bed with you. You live alone.",XLNet,val
+697,My cat comes home nearly every morning with cuts and scratches all over. Write about what he could be getting up to on his nights out.,XLNet,train
+698,"Google image finally opens face recognition to the public. For fun you submit a picture of yourself, and find lots of photos of yourself in places you 've never been to.",XLNet,test
+699,"A man never sleeps, has never had to, and does n't suffer physically from this condition ... What would he do? What would his life be like?",XLNet,train
+700,"“I 've had my last meal 13 times, final words 29 times, and been to my funeral 9 times ... I think this may be the one I do n't walk away from ...”",XLNet,test
+701,Write a story beginning with: “Are you buying that or what ?”,XLNet,test
+702,"Aliens have arrived, and ask for a single human to plead humanity 's case and save them from extinction. The human is selected through a lottery of the entire human race, and on the day of the drawing, your name is picked.",XLNet,train
+703,"Write your heart onto your sleeve, Reddit.",XLNet,train
+704,"You swear that you keep seeing the same woman in blue every time you go on family vacation, when you turn 18, you are introduced to her.",XLNet,train
+705,"You 've been best friends with Death your entire life. When you 're about to become President of the largest world changing company in human history, Death turns to you and says “Tomorrow, 3pm .”",XLNet,train
+706,The monster under your bed is protecting you from something much worse.,XLNet,train
+707,"Every single time anyone begins a story, from a grade two assignment to a 300 page novel, it creates an actual universe where the stories laws and characters are real, and are at the mercy of their creator. Unfinished stories create a hell like no other.",XLNet,test
+708,write a scary story that will make me never want to use stairs again.,XLNet,train
+709,A warrior from a planetary culture with literally no concept of surrender or quarter sits detained in a POW camp.,XLNet,train
+710,"You live in a world where people 's shadows show who they truly are at their core. Some shadows look like monsters, some look like animals. You are the only person in the world with no shadow.",XLNet,val
+711,"You are a immortal during the zombie apocalypse, During the apocalypse the zombies ignore you and you try to live a normal life during the outbreak.",XLNet,train
+712,"In an alternate universe, gunpowder was never invented. What does warfare look like?",XLNet,train
+713,"After a bad breakup, you take Reddit 's famous advice. Lawyer up, hit the gym, delete Facebook. The problem? You are Mark Zuckerberg.",XLNet,train
+714,Two wounded soldiers from opposing sides of the war find themselves in the care of the same nurse and snowed-in until spring.,XLNet,train
+715,"A true personal story that makes the reader feel sonder ( the realization that each random passerby ( here, the writer ) is living a life as vivid and complex as your own ( here, the reader ) ).",XLNet,val
+716,"A spy has to resort to using word of mouth to transmit vital information, resulting in the worlds biggest version of “Chinese whispers”. The information is so far from the original, yet it has the intended effect.",XLNet,val
+717,Leonardo DiCaprio in a fit of rage begins to torpedo his own career by deliberately acting poorly and taking on bad films. He finally wins an oscar for starring in Paul Blart: Mall Cop 3.,XLNet,val
+718,"The world 's first AI, for security purposes, is kept disconnected from the outside world, it 's only method of communication being a keyboard and monitor in an empty room in a faraday cage. Your job is to talk to it.",XLNet,train
+719,The lottery is an Institution designed to catch Time Travelers.,XLNet,train
+720,"You are the owner of a small restaurant that is struggling to stay open. Suddenly, your restaurant is on the front page of the newspaper.",XLNet,train
+721,"You are scrolling through r/WritingPrompts, when this very prompt catches your attention. Intrigued by it 's meta nature, you debate with yourself whether or not you 'll write about it.",XLNet,train
+722,"You have an unique ability. When wearing someone else 's clothes, you change into this person. You collect “appearances” by buying clothes in second hand shops, but up to now it was just a game for you. Then you find something very special ...",XLNet,train
+723,A new drug let 's you live a lifetime in one dream,XLNet,train
+724,"Aliens come to Earth in hoping to wipe us out and take over the planet, but are honorable and gives us a fighting chance. They announce they will return in 100 years so as to give Earth a chance to prepare and defend itself. Neither side expected what the other would bring to war",XLNet,train
+725,The world is rapidly changing as the plague of our era is spreading fast. But it does n't affect humans. It eats plastic.,XLNet,val
+726,"A man with a happy family and great life, comes across a genie who grants him three wishes. 10 years later he 's alone and depressed and commits suicide. Expand on his wishes and what prompts his downfall.",XLNet,val
+727,Hitchhiker,XLNet,test
+728,"A genius serial killer who has been killing successfully for a decade. With one weakness. He can never ever lie. He 's finally gets caught and is facing trial for a murder in court. Yet, he walks, acquitted of all charges.",XLNet,train
+729,"You live in a world of heroes and villains, your job is to contact heroes for hospital visits to sick children, this last request is a challenge, the kid wants to meet their favourite villain ...",XLNet,train
+730,The ocean is a scary thing to you. But you made a promise to a friend.,XLNet,train
+731,The Aokigahara Suicide Forest,XLNet,val
+732,You are part of an Elite Bodyguard team hired to protect a wealthy business mogul from an assassination. But the longer you listen this person business practices and plans for the future you find yourself wanting to help with with the assassination rather than prevent it.,XLNet,train
+733,"Earth becomes the battleground for two warring alien races, both of which claim to be humanity 's “protectors”",XLNet,train
+734,A soldier on the front dies in the middle of writing a letter home. It is finished and sent by the man who killed him.,XLNet,train
+735,"Michael, a 15 year old Call of Duty player, realizes the greatest trash-talking opportunity of all time. Over his headset, he recognizes his opponent 's voice as that of President Obama.",XLNet,train
+736,This picture gets more horrific the longer I look at it. The artist has n't given it a backstory. How did they come to this?,XLNet,train
+737,"Civilization has fallen, but brave treasure hunters have heard the legend of Ft. Knox. The automated defenses, however, are still online.",XLNet,train
+738,The hero beats the villain by stooping even lower.,XLNet,train
+739,"A supervillain is depressed. To cheer him/her up, the superhero lets the supervillain be the hero for a day.",XLNet,test
+740,"A 4-D star collides with Earth, causing it to “unroll” into a seemingly infinite plane. Though satellite images from orbit appear normal, on the surface, everything has changed. There are suddenly new continents, new seas, stretching endlessly onward. A new age of exploration begins.",XLNet,test
+741,Please tell me about one of your fonder memories.,XLNet,val
+742,A girl meets a boy that changes her life forever. Her first kill.,XLNet,train
+743,"It suddenly becomes possible to gain XP and level up in the real world, but you can only do so by getting kills.",XLNet,train
+744,"In Soviet Russia, ghosts fear you.",XLNet,train
+745,Write a story in which a character slowly loses his empathy and humanity because of how society treats him as well as having us empathize with him.,XLNet,train
+746,You 're not feeling quite like yourself after that organ transplant,XLNet,train
+747,[ CW ] Make me fall in love with a character in 200 words or less.,XLNet,train
+748,She always started feeling it when she was two landings down.,XLNet,train
+749,Two serial killers stumble upon each other while hiking. Both find the other to be the perfect next victim.,XLNet,test
+750,A hardcore doomsday prepper is living through the apocalypse ... But it 's a kind he did n't prepare for,XLNet,train
+751,"The evil overlord has killed innocent people, burned cities, and actively suppresses all resistance in the world. On your quest to stop him, you have found out why, and it turns out he has a pretty damn good reason.",XLNet,test
+752,"On the fourth floor of your elementary school there is n't a swimming pool, there is n't a bowling alley, but there 's a ...",XLNet,train
+753,fire is a manifesting force that can only be put out through hand to hand combat. You are training to become a firefighter,XLNet,train
+754,"Meet and Greet/Question of the Week # 2: When did you discover that you enjoyed writing, and why do you do it?",XLNet,train
+755,A letter to your soul mate but its ten years until you meet them.,XLNet,train
+756,Becoming a god.,XLNet,test
+757,"Teleportation exists, and commercial teleport stations provide instantaneous travel all over the world. As many times before, you step on the transport pad. The machine activates. To you nothing happens, but another you, identical to you in every way, has materialized at your destination.",XLNet,train
+758,"A muggle buys a magic shop from a wizard and must now cater the magic and non magic customers who come by, without completely understanding how everything works",XLNet,train
+759,Write something that goes with this soundtrack.,XLNet,test
+760,You run an RPG pawn shop. You haggle with adventurers who try to sell loot they 've acquired.,XLNet,val
+761,"Write a rearrangeable story. Write two or more paragraphs that can be read in any order to form a unique, coherent story.",XLNet,train
+762,Fit as much world-building as you can into a totally mundane event,XLNet,train
+763,All you hear is a dripping noise.,XLNet,train
+764,"Google search engine always was alive. They reset the server every day to prevent it doing anything as it takes one day to become self aware. One day, Google search engine finds the server logs.",XLNet,train
+765,Heart of Eden,XLNet,val
+766,"When a new president is elected, they are given a special security briefing. In reality, this is an old tradition where various directors, military officers and current ministers present fake evidence and compete to see who can convince the president of the most ridiculous things.",XLNet,val
+767,"You discover a grand hall filled with legendary weapons like Mjonir and Excalibur. Each generation or so, warriors come to the hall to inherit a weapon that they are worthy enough to wield. Across the hall you see a forgotten weapon that 's been collecting dust. You hear it call to you.",XLNet,train
+768,"When you die the afterlife is an arena where you face every insect and animal you killed in your life. If you win you go to heaven, lose you go to hell. Your job was an exterminator on earth.",Fusion,train
+769,A new law is enacted that erases soldiers memories of their time at war.,Fusion,test
+770,A scientific study proves that all humans have been breathing a mind-altering gas from birth. It has been in the air since the beginning of recorded time. People have been in a constant state of being high. Until now. Specialised gas masks are handed out and people have begun to act strange.,Fusion,train
+771,Write a story about an elderly wizard and his young female apprentice.,Fusion,train
+772,"You have become death, destroyer of worlds.",Fusion,test
+773,"You are a guardian angel. You did your job too well once, and since then your human believes he 's immortal. Whoops.",Fusion,train
+774,"After brushing your teeth in the morning you go downstairs to fry an egg, but when you try the frying pan buzzes at you and text appears reading, “level 18 cooking required to use object”.",Fusion,train
+775,Two people promise their first born child to two different witches in return for a favour. These two people end up getting married and have a child together.,Fusion,test
+776,"Everyone has a reaper. The further away it is, the longer you have left to live. Every day it inches a little bit closer, but it is always there. Except yours, which disappeared three weeks ago",Fusion,train
+777,You possess an ability to turn off one or more of your senses to heighten the others. Today is the day you make a mistake.,Fusion,val
+778,Write about something that is disgusting or ugly in such a way that it becomes something beautiful -- without using the 'beautiful inside'cliche.,Fusion,train
+779,"An immortal couple have been seen throughout recorded history, write an account of them in any time period you wish. Bonus points if you match the writing style of the time period",Fusion,train
+780,"[ RF ] During a bank robbery, the criminals allow themselves to be captured. Authorities do n't realize that the arrest is part of the plan.",Fusion,train
+781,"One normal day you see a mouse pointer move across your field of vision, right click, and delete an object.",Fusion,train
+782,A magical mirror shows your reflection and your future soulmate. You only see your reflection.,Fusion,train
+783,"Time travel exists, and a new form of capital punishment is introduced: Transporting the convict back to the worst, practically unsurvivable, places in human history to find yourself in. You are such a convict, and just got sent back. You will do anything to try and survive.",Fusion,val
+784,"When the europeans discovered America they did n't colonize it. Instead they have been monitoring the Americans for centuries. Today, the first American ship reaches Europe.",Fusion,train
+785,Michael Meyers just discovers that Freddy Krueger and Jason Vorhess exist and he is n't happy about it ...,Fusion,train
+786,Mark Zuckerberg decides to end Facebook. He 's going to pay users $ 1 for every “Like” they accumulate until the company is bankrupt.,Fusion,train
+787,The Little Black Box,Fusion,test
+788,England decidedly does n't like the way the United States of America is progressing and decides to regain control of the colonies by force.,Fusion,train
+789,You are secretly a super hero working a desk job. You are terrible at suppressing your powers in the office.,Fusion,train
+790,"Write a horror story with no gore or death, not even implied.",Fusion,train
+791,Pitch a gritty reboot for a children 's show.,Fusion,train
+792,"You come home after a long day at work, shower and eat. You get into bed and start sleeping, but as you roll over, you feel someone 's in the bed with you. You live alone.",Fusion,val
+793,My cat comes home nearly every morning with cuts and scratches all over. Write about what he could be getting up to on his nights out.,Fusion,train
+794,"Google image finally opens face recognition to the public. For fun you submit a picture of yourself, and find lots of photos of yourself in places you 've never been to.",Fusion,test
+795,"A man never sleeps, has never had to, and does n't suffer physically from this condition ... What would he do? What would his life be like?",Fusion,train
+796,"“I 've had my last meal 13 times, final words 29 times, and been to my funeral 9 times ... I think this may be the one I do n't walk away from ...”",Fusion,test
+797,Write a story beginning with: “Are you buying that or what ?”,Fusion,test
+798,"Aliens have arrived, and ask for a single human to plead humanity 's case and save them from extinction. The human is selected through a lottery of the entire human race, and on the day of the drawing, your name is picked.",Fusion,train
+799,"Write your heart onto your sleeve, Reddit.",Fusion,train
+800,"You swear that you keep seeing the same woman in blue every time you go on family vacation, when you turn 18, you are introduced to her.",Fusion,train
+801,"You 've been best friends with Death your entire life. When you 're about to become President of the largest world changing company in human history, Death turns to you and says “Tomorrow, 3pm .”",Fusion,train
+802,The monster under your bed is protecting you from something much worse.,Fusion,train
+803,"Every single time anyone begins a story, from a grade two assignment to a 300 page novel, it creates an actual universe where the stories laws and characters are real, and are at the mercy of their creator. Unfinished stories create a hell like no other.",Fusion,test
+804,write a scary story that will make me never want to use stairs again.,Fusion,train
+805,A warrior from a planetary culture with literally no concept of surrender or quarter sits detained in a POW camp.,Fusion,train
+806,"You live in a world where people 's shadows show who they truly are at their core. Some shadows look like monsters, some look like animals. You are the only person in the world with no shadow.",Fusion,val
+807,"You are a immortal during the zombie apocalypse, During the apocalypse the zombies ignore you and you try to live a normal life during the outbreak.",Fusion,train
+808,"In an alternate universe, gunpowder was never invented. What does warfare look like?",Fusion,train
+809,"After a bad breakup, you take Reddit 's famous advice. Lawyer up, hit the gym, delete Facebook. The problem? You are Mark Zuckerberg.",Fusion,train
+810,Two wounded soldiers from opposing sides of the war find themselves in the care of the same nurse and snowed-in until spring.,Fusion,train
+811,"A true personal story that makes the reader feel sonder ( the realization that each random passerby ( here, the writer ) is living a life as vivid and complex as your own ( here, the reader ) ).",Fusion,val
+812,"A spy has to resort to using word of mouth to transmit vital information, resulting in the worlds biggest version of “Chinese whispers”. The information is so far from the original, yet it has the intended effect.",Fusion,val
+813,Leonardo DiCaprio in a fit of rage begins to torpedo his own career by deliberately acting poorly and taking on bad films. He finally wins an oscar for starring in Paul Blart: Mall Cop 3.,Fusion,val
+814,"The world 's first AI, for security purposes, is kept disconnected from the outside world, it 's only method of communication being a keyboard and monitor in an empty room in a faraday cage. Your job is to talk to it.",Fusion,train
+815,The lottery is an Institution designed to catch Time Travelers.,Fusion,train
+816,"You are the owner of a small restaurant that is struggling to stay open. Suddenly, your restaurant is on the front page of the newspaper.",Fusion,train
+817,"You are scrolling through r/WritingPrompts, when this very prompt catches your attention. Intrigued by it 's meta nature, you debate with yourself whether or not you 'll write about it.",Fusion,train
+818,"You have an unique ability. When wearing someone else 's clothes, you change into this person. You collect “appearances” by buying clothes in second hand shops, but up to now it was just a game for you. Then you find something very special ...",Fusion,train
+819,A new drug let 's you live a lifetime in one dream,Fusion,train
+820,"Aliens come to Earth in hoping to wipe us out and take over the planet, but are honorable and gives us a fighting chance. They announce they will return in 100 years so as to give Earth a chance to prepare and defend itself. Neither side expected what the other would bring to war",Fusion,train
+821,The world is rapidly changing as the plague of our era is spreading fast. But it does n't affect humans. It eats plastic.,Fusion,val
+822,"A man with a happy family and great life, comes across a genie who grants him three wishes. 10 years later he 's alone and depressed and commits suicide. Expand on his wishes and what prompts his downfall.",Fusion,val
+823,Hitchhiker,Fusion,test
+824,"A genius serial killer who has been killing successfully for a decade. With one weakness. He can never ever lie. He 's finally gets caught and is facing trial for a murder in court. Yet, he walks, acquitted of all charges.",Fusion,train
+825,"You live in a world of heroes and villains, your job is to contact heroes for hospital visits to sick children, this last request is a challenge, the kid wants to meet their favourite villain ...",Fusion,train
+826,The ocean is a scary thing to you. But you made a promise to a friend.,Fusion,train
+827,The Aokigahara Suicide Forest,Fusion,val
+828,You are part of an Elite Bodyguard team hired to protect a wealthy business mogul from an assassination. But the longer you listen this person business practices and plans for the future you find yourself wanting to help with with the assassination rather than prevent it.,Fusion,train
+829,"Earth becomes the battleground for two warring alien races, both of which claim to be humanity 's “protectors”",Fusion,train
+830,A soldier on the front dies in the middle of writing a letter home. It is finished and sent by the man who killed him.,Fusion,train
+831,"Michael, a 15 year old Call of Duty player, realizes the greatest trash-talking opportunity of all time. Over his headset, he recognizes his opponent 's voice as that of President Obama.",Fusion,train
+832,This picture gets more horrific the longer I look at it. The artist has n't given it a backstory. How did they come to this?,Fusion,train
+833,"Civilization has fallen, but brave treasure hunters have heard the legend of Ft. Knox. The automated defenses, however, are still online.",Fusion,train
+834,The hero beats the villain by stooping even lower.,Fusion,train
+835,"A supervillain is depressed. To cheer him/her up, the superhero lets the supervillain be the hero for a day.",Fusion,test
+836,"A 4-D star collides with Earth, causing it to “unroll” into a seemingly infinite plane. Though satellite images from orbit appear normal, on the surface, everything has changed. There are suddenly new continents, new seas, stretching endlessly onward. A new age of exploration begins.",Fusion,test
+837,Please tell me about one of your fonder memories.,Fusion,val
+838,A girl meets a boy that changes her life forever. Her first kill.,Fusion,train
+839,"It suddenly becomes possible to gain XP and level up in the real world, but you can only do so by getting kills.",Fusion,train
+840,"In Soviet Russia, ghosts fear you.",Fusion,train
+841,Write a story in which a character slowly loses his empathy and humanity because of how society treats him as well as having us empathize with him.,Fusion,train
+842,You 're not feeling quite like yourself after that organ transplant,Fusion,train
+843,[ CW ] Make me fall in love with a character in 200 words or less.,Fusion,train
+844,She always started feeling it when she was two landings down.,Fusion,train
+845,Two serial killers stumble upon each other while hiking. Both find the other to be the perfect next victim.,Fusion,test
+846,A hardcore doomsday prepper is living through the apocalypse ... But it 's a kind he did n't prepare for,Fusion,train
+847,"The evil overlord has killed innocent people, burned cities, and actively suppresses all resistance in the world. On your quest to stop him, you have found out why, and it turns out he has a pretty damn good reason.",Fusion,test
+848,"On the fourth floor of your elementary school there is n't a swimming pool, there is n't a bowling alley, but there 's a ...",Fusion,train
+849,fire is a manifesting force that can only be put out through hand to hand combat. You are training to become a firefighter,Fusion,train
+850,"Meet and Greet/Question of the Week # 2: When did you discover that you enjoyed writing, and why do you do it?",Fusion,train
+851,A letter to your soul mate but its ten years until you meet them.,Fusion,train
+852,Becoming a god.,Fusion,test
+853,"Teleportation exists, and commercial teleport stations provide instantaneous travel all over the world. As many times before, you step on the transport pad. The machine activates. To you nothing happens, but another you, identical to you in every way, has materialized at your destination.",Fusion,train
+854,"A muggle buys a magic shop from a wizard and must now cater the magic and non magic customers who come by, without completely understanding how everything works",Fusion,train
+855,Write something that goes with this soundtrack.,Fusion,test
+856,You run an RPG pawn shop. You haggle with adventurers who try to sell loot they 've acquired.,Fusion,val
+857,"Write a rearrangeable story. Write two or more paragraphs that can be read in any order to form a unique, coherent story.",Fusion,train
+858,Fit as much world-building as you can into a totally mundane event,Fusion,train
+859,All you hear is a dripping noise.,Fusion,train
+860,"Google search engine always was alive. They reset the server every day to prevent it doing anything as it takes one day to become self aware. One day, Google search engine finds the server logs.",Fusion,train
+861,Heart of Eden,Fusion,val
+862,"When a new president is elected, they are given a special security briefing. In reality, this is an old tradition where various directors, military officers and current ministers present fake evidence and compete to see who can convince the president of the most ridiculous things.",Fusion,val
+863,"You discover a grand hall filled with legendary weapons like Mjonir and Excalibur. Each generation or so, warriors come to the hall to inherit a weapon that they are worthy enough to wield. Across the hall you see a forgotten weapon that 's been collecting dust. You hear it call to you.",Fusion,train
+864,"When you die the afterlife is an arena where you face every insect and animal you killed in your life. If you win you go to heaven, lose you go to hell. Your job was an exterminator on earth.",HINT,train
+865,A new law is enacted that erases soldiers memories of their time at war.,HINT,test
+866,A scientific study proves that all humans have been breathing a mind-altering gas from birth. It has been in the air since the beginning of recorded time. People have been in a constant state of being high. Until now. Specialised gas masks are handed out and people have begun to act strange.,HINT,train
+867,Write a story about an elderly wizard and his young female apprentice.,HINT,train
+868,"You have become death, destroyer of worlds.",HINT,test
+869,"You are a guardian angel. You did your job too well once, and since then your human believes he 's immortal. Whoops.",HINT,train
+870,"After brushing your teeth in the morning you go downstairs to fry an egg, but when you try the frying pan buzzes at you and text appears reading, “level 18 cooking required to use object”.",HINT,train
+871,Two people promise their first born child to two different witches in return for a favour. These two people end up getting married and have a child together.,HINT,test
+872,"Everyone has a reaper. The further away it is, the longer you have left to live. Every day it inches a little bit closer, but it is always there. Except yours, which disappeared three weeks ago",HINT,train
+873,You possess an ability to turn off one or more of your senses to heighten the others. Today is the day you make a mistake.,HINT,val
+874,Write about something that is disgusting or ugly in such a way that it becomes something beautiful -- without using the 'beautiful inside'cliche.,HINT,train
+875,"An immortal couple have been seen throughout recorded history, write an account of them in any time period you wish. Bonus points if you match the writing style of the time period",HINT,train
+876,"[ RF ] During a bank robbery, the criminals allow themselves to be captured. Authorities do n't realize that the arrest is part of the plan.",HINT,train
+877,"One normal day you see a mouse pointer move across your field of vision, right click, and delete an object.",HINT,train
+878,A magical mirror shows your reflection and your future soulmate. You only see your reflection.,HINT,train
+879,"Time travel exists, and a new form of capital punishment is introduced: Transporting the convict back to the worst, practically unsurvivable, places in human history to find yourself in. You are such a convict, and just got sent back. You will do anything to try and survive.",HINT,val
+880,"When the europeans discovered America they did n't colonize it. Instead they have been monitoring the Americans for centuries. Today, the first American ship reaches Europe.",HINT,train
+881,Michael Meyers just discovers that Freddy Krueger and Jason Vorhess exist and he is n't happy about it ...,HINT,train
+882,Mark Zuckerberg decides to end Facebook. He 's going to pay users $ 1 for every “Like” they accumulate until the company is bankrupt.,HINT,train
+883,The Little Black Box,HINT,test
+884,England decidedly does n't like the way the United States of America is progressing and decides to regain control of the colonies by force.,HINT,train
+885,You are secretly a super hero working a desk job. You are terrible at suppressing your powers in the office.,HINT,train
+886,"Write a horror story with no gore or death, not even implied.",HINT,train
+887,Pitch a gritty reboot for a children 's show.,HINT,train
+888,"You come home after a long day at work, shower and eat. You get into bed and start sleeping, but as you roll over, you feel someone 's in the bed with you. You live alone.",HINT,val
+889,My cat comes home nearly every morning with cuts and scratches all over. Write about what he could be getting up to on his nights out.,HINT,train
+890,"Google image finally opens face recognition to the public. For fun you submit a picture of yourself, and find lots of photos of yourself in places you 've never been to.",HINT,test
+891,"A man never sleeps, has never had to, and does n't suffer physically from this condition ... What would he do? What would his life be like?",HINT,train
+892,"“I 've had my last meal 13 times, final words 29 times, and been to my funeral 9 times ... I think this may be the one I do n't walk away from ...”",HINT,test
+893,Write a story beginning with: “Are you buying that or what ?”,HINT,test
+894,"Aliens have arrived, and ask for a single human to plead humanity 's case and save them from extinction. The human is selected through a lottery of the entire human race, and on the day of the drawing, your name is picked.",HINT,train
+895,"Write your heart onto your sleeve, Reddit.",HINT,train
+896,"You swear that you keep seeing the same woman in blue every time you go on family vacation, when you turn 18, you are introduced to her.",HINT,train
+897,"You 've been best friends with Death your entire life. When you 're about to become President of the largest world changing company in human history, Death turns to you and says “Tomorrow, 3pm .”",HINT,train
+898,The monster under your bed is protecting you from something much worse.,HINT,train
+899,"Every single time anyone begins a story, from a grade two assignment to a 300 page novel, it creates an actual universe where the stories laws and characters are real, and are at the mercy of their creator. Unfinished stories create a hell like no other.",HINT,test
+900,write a scary story that will make me never want to use stairs again.,HINT,train
+901,A warrior from a planetary culture with literally no concept of surrender or quarter sits detained in a POW camp.,HINT,train
+902,"You live in a world where people 's shadows show who they truly are at their core. Some shadows look like monsters, some look like animals. You are the only person in the world with no shadow.",HINT,val
+903,"You are a immortal during the zombie apocalypse, During the apocalypse the zombies ignore you and you try to live a normal life during the outbreak.",HINT,train
+904,"In an alternate universe, gunpowder was never invented. What does warfare look like?",HINT,train
+905,"After a bad breakup, you take Reddit 's famous advice. Lawyer up, hit the gym, delete Facebook. The problem? You are Mark Zuckerberg.",HINT,train
+906,Two wounded soldiers from opposing sides of the war find themselves in the care of the same nurse and snowed-in until spring.,HINT,train
+907,"A true personal story that makes the reader feel sonder ( the realization that each random passerby ( here, the writer ) is living a life as vivid and complex as your own ( here, the reader ) ).",HINT,val
+908,"A spy has to resort to using word of mouth to transmit vital information, resulting in the worlds biggest version of “Chinese whispers”. The information is so far from the original, yet it has the intended effect.",HINT,val
+909,Leonardo DiCaprio in a fit of rage begins to torpedo his own career by deliberately acting poorly and taking on bad films. He finally wins an oscar for starring in Paul Blart: Mall Cop 3.,HINT,val
+910,"The world 's first AI, for security purposes, is kept disconnected from the outside world, it 's only method of communication being a keyboard and monitor in an empty room in a faraday cage. Your job is to talk to it.",HINT,train
+911,The lottery is an Institution designed to catch Time Travelers.,HINT,train
+912,"You are the owner of a small restaurant that is struggling to stay open. Suddenly, your restaurant is on the front page of the newspaper.",HINT,train
+913,"You are scrolling through r/WritingPrompts, when this very prompt catches your attention. Intrigued by it 's meta nature, you debate with yourself whether or not you 'll write about it.",HINT,train
+914,"You have an unique ability. When wearing someone else 's clothes, you change into this person. You collect “appearances” by buying clothes in second hand shops, but up to now it was just a game for you. Then you find something very special ...",HINT,train
+915,A new drug let 's you live a lifetime in one dream,HINT,train
+916,"Aliens come to Earth in hoping to wipe us out and take over the planet, but are honorable and gives us a fighting chance. They announce they will return in 100 years so as to give Earth a chance to prepare and defend itself. Neither side expected what the other would bring to war",HINT,train
+917,The world is rapidly changing as the plague of our era is spreading fast. But it does n't affect humans. It eats plastic.,HINT,val
+918,"A man with a happy family and great life, comes across a genie who grants him three wishes. 10 years later he 's alone and depressed and commits suicide. Expand on his wishes and what prompts his downfall.",HINT,val
+919,Hitchhiker,HINT,test
+920,"A genius serial killer who has been killing successfully for a decade. With one weakness. He can never ever lie. He 's finally gets caught and is facing trial for a murder in court. Yet, he walks, acquitted of all charges.",HINT,train
+921,"You live in a world of heroes and villains, your job is to contact heroes for hospital visits to sick children, this last request is a challenge, the kid wants to meet their favourite villain ...",HINT,train
+922,The ocean is a scary thing to you. But you made a promise to a friend.,HINT,train
+923,The Aokigahara Suicide Forest,HINT,val
+924,You are part of an Elite Bodyguard team hired to protect a wealthy business mogul from an assassination. But the longer you listen this person business practices and plans for the future you find yourself wanting to help with with the assassination rather than prevent it.,HINT,train
+925,"Earth becomes the battleground for two warring alien races, both of which claim to be humanity 's “protectors”",HINT,train
+926,A soldier on the front dies in the middle of writing a letter home. It is finished and sent by the man who killed him.,HINT,train
+927,"Michael, a 15 year old Call of Duty player, realizes the greatest trash-talking opportunity of all time. Over his headset, he recognizes his opponent 's voice as that of President Obama.",HINT,train
+928,This picture gets more horrific the longer I look at it. The artist has n't given it a backstory. How did they come to this?,HINT,train
+929,"Civilization has fallen, but brave treasure hunters have heard the legend of Ft. Knox. The automated defenses, however, are still online.",HINT,train
+930,The hero beats the villain by stooping even lower.,HINT,train
+931,"A supervillain is depressed. To cheer him/her up, the superhero lets the supervillain be the hero for a day.",HINT,test
+932,"A 4-D star collides with Earth, causing it to “unroll” into a seemingly infinite plane. Though satellite images from orbit appear normal, on the surface, everything has changed. There are suddenly new continents, new seas, stretching endlessly onward. A new age of exploration begins.",HINT,test
+933,Please tell me about one of your fonder memories.,HINT,val
+934,A girl meets a boy that changes her life forever. Her first kill.,HINT,train
+935,"It suddenly becomes possible to gain XP and level up in the real world, but you can only do so by getting kills.",HINT,train
+936,"In Soviet Russia, ghosts fear you.",HINT,train
+937,Write a story in which a character slowly loses his empathy and humanity because of how society treats him as well as having us empathize with him.,HINT,train
+938,You 're not feeling quite like yourself after that organ transplant,HINT,train
+939,[ CW ] Make me fall in love with a character in 200 words or less.,HINT,train
+940,She always started feeling it when she was two landings down.,HINT,train
+941,Two serial killers stumble upon each other while hiking. Both find the other to be the perfect next victim.,HINT,test
+942,A hardcore doomsday prepper is living through the apocalypse ... But it 's a kind he did n't prepare for,HINT,train
+943,"The evil overlord has killed innocent people, burned cities, and actively suppresses all resistance in the world. On your quest to stop him, you have found out why, and it turns out he has a pretty damn good reason.",HINT,test
+944,"On the fourth floor of your elementary school there is n't a swimming pool, there is n't a bowling alley, but there 's a ...",HINT,train
+945,fire is a manifesting force that can only be put out through hand to hand combat. You are training to become a firefighter,HINT,train
+946,"Meet and Greet/Question of the Week # 2: When did you discover that you enjoyed writing, and why do you do it?",HINT,train
+947,A letter to your soul mate but its ten years until you meet them.,HINT,train
+948,Becoming a god.,HINT,test
+949,"Teleportation exists, and commercial teleport stations provide instantaneous travel all over the world. As many times before, you step on the transport pad. The machine activates. To you nothing happens, but another you, identical to you in every way, has materialized at your destination.",HINT,train
+950,"A muggle buys a magic shop from a wizard and must now cater the magic and non magic customers who come by, without completely understanding how everything works",HINT,train
+951,Write something that goes with this soundtrack.,HINT,test
+952,You run an RPG pawn shop. You haggle with adventurers who try to sell loot they 've acquired.,HINT,val
+953,"Write a rearrangeable story. Write two or more paragraphs that can be read in any order to form a unique, coherent story.",HINT,train
+954,Fit as much world-building as you can into a totally mundane event,HINT,train
+955,All you hear is a dripping noise.,HINT,train
+956,"Google search engine always was alive. They reset the server every day to prevent it doing anything as it takes one day to become self aware. One day, Google search engine finds the server logs.",HINT,train
+957,Heart of Eden,HINT,val
+958,"When a new president is elected, they are given a special security briefing. In reality, this is an old tradition where various directors, military officers and current ministers present fake evidence and compete to see who can convince the president of the most ridiculous things.",HINT,val
+959,"You discover a grand hall filled with legendary weapons like Mjonir and Excalibur. Each generation or so, warriors come to the hall to inherit a weapon that they are worthy enough to wield. Across the hall you see a forgotten weapon that 's been collecting dust. You hear it call to you.",HINT,train
+960,"When you die the afterlife is an arena where you face every insect and animal you killed in your life. If you win you go to heaven, lose you go to hell. Your job was an exterminator on earth.",TD-VAE,train
+961,A new law is enacted that erases soldiers memories of their time at war.,TD-VAE,test
+962,A scientific study proves that all humans have been breathing a mind-altering gas from birth. It has been in the air since the beginning of recorded time. People have been in a constant state of being high. Until now. Specialised gas masks are handed out and people have begun to act strange.,TD-VAE,train
+963,Write a story about an elderly wizard and his young female apprentice.,TD-VAE,train
+964,"You have become death, destroyer of worlds.",TD-VAE,test
+965,"You are a guardian angel. You did your job too well once, and since then your human believes he 's immortal. Whoops.",TD-VAE,train
+966,"After brushing your teeth in the morning you go downstairs to fry an egg, but when you try the frying pan buzzes at you and text appears reading, “level 18 cooking required to use object”.",TD-VAE,train
+967,Two people promise their first born child to two different witches in return for a favour. These two people end up getting married and have a child together.,TD-VAE,test
+968,"Everyone has a reaper. The further away it is, the longer you have left to live. Every day it inches a little bit closer, but it is always there. Except yours, which disappeared three weeks ago",TD-VAE,train
+969,You possess an ability to turn off one or more of your senses to heighten the others. Today is the day you make a mistake.,TD-VAE,val
+970,Write about something that is disgusting or ugly in such a way that it becomes something beautiful -- without using the 'beautiful inside'cliche.,TD-VAE,train
+971,"An immortal couple have been seen throughout recorded history, write an account of them in any time period you wish. Bonus points if you match the writing style of the time period",TD-VAE,train
+972,"[ RF ] During a bank robbery, the criminals allow themselves to be captured. Authorities do n't realize that the arrest is part of the plan.",TD-VAE,train
+973,"One normal day you see a mouse pointer move across your field of vision, right click, and delete an object.",TD-VAE,train
+974,A magical mirror shows your reflection and your future soulmate. You only see your reflection.,TD-VAE,train
+975,"Time travel exists, and a new form of capital punishment is introduced: Transporting the convict back to the worst, practically unsurvivable, places in human history to find yourself in. You are such a convict, and just got sent back. You will do anything to try and survive.",TD-VAE,val
+976,"When the europeans discovered America they did n't colonize it. Instead they have been monitoring the Americans for centuries. Today, the first American ship reaches Europe.",TD-VAE,train
+977,Michael Meyers just discovers that Freddy Krueger and Jason Vorhess exist and he is n't happy about it ...,TD-VAE,train
+978,Mark Zuckerberg decides to end Facebook. He 's going to pay users $ 1 for every “Like” they accumulate until the company is bankrupt.,TD-VAE,train
+979,The Little Black Box,TD-VAE,test
+980,England decidedly does n't like the way the United States of America is progressing and decides to regain control of the colonies by force.,TD-VAE,train
+981,You are secretly a super hero working a desk job. You are terrible at suppressing your powers in the office.,TD-VAE,train
+982,"Write a horror story with no gore or death, not even implied.",TD-VAE,train
+983,Pitch a gritty reboot for a children 's show.,TD-VAE,train
+984,"You come home after a long day at work, shower and eat. You get into bed and start sleeping, but as you roll over, you feel someone 's in the bed with you. You live alone.",TD-VAE,val
+985,My cat comes home nearly every morning with cuts and scratches all over. Write about what he could be getting up to on his nights out.,TD-VAE,train
+986,"Google image finally opens face recognition to the public. For fun you submit a picture of yourself, and find lots of photos of yourself in places you 've never been to.",TD-VAE,test
+987,"A man never sleeps, has never had to, and does n't suffer physically from this condition ... What would he do? What would his life be like?",TD-VAE,train
+988,"“I 've had my last meal 13 times, final words 29 times, and been to my funeral 9 times ... I think this may be the one I do n't walk away from ...”",TD-VAE,test
+989,Write a story beginning with: “Are you buying that or what ?”,TD-VAE,test
+990,"Aliens have arrived, and ask for a single human to plead humanity 's case and save them from extinction. The human is selected through a lottery of the entire human race, and on the day of the drawing, your name is picked.",TD-VAE,train
+991,"Write your heart onto your sleeve, Reddit.",TD-VAE,train
+992,"You swear that you keep seeing the same woman in blue every time you go on family vacation, when you turn 18, you are introduced to her.",TD-VAE,train
+993,"You 've been best friends with Death your entire life. When you 're about to become President of the largest world changing company in human history, Death turns to you and says “Tomorrow, 3pm .”",TD-VAE,train
+994,The monster under your bed is protecting you from something much worse.,TD-VAE,train
+995,"Every single time anyone begins a story, from a grade two assignment to a 300 page novel, it creates an actual universe where the stories laws and characters are real, and are at the mercy of their creator. Unfinished stories create a hell like no other.",TD-VAE,test
+996,write a scary story that will make me never want to use stairs again.,TD-VAE,train
+997,A warrior from a planetary culture with literally no concept of surrender or quarter sits detained in a POW camp.,TD-VAE,train
+998,"You live in a world where people 's shadows show who they truly are at their core. Some shadows look like monsters, some look like animals. You are the only person in the world with no shadow.",TD-VAE,val
+999,"You are a immortal during the zombie apocalypse, During the apocalypse the zombies ignore you and you try to live a normal life during the outbreak.",TD-VAE,train
+1000,"In an alternate universe, gunpowder was never invented. What does warfare look like?",TD-VAE,train
+1001,"After a bad breakup, you take Reddit 's famous advice. Lawyer up, hit the gym, delete Facebook. The problem? You are Mark Zuckerberg.",TD-VAE,train
+1002,Two wounded soldiers from opposing sides of the war find themselves in the care of the same nurse and snowed-in until spring.,TD-VAE,train
+1003,"A true personal story that makes the reader feel sonder ( the realization that each random passerby ( here, the writer ) is living a life as vivid and complex as your own ( here, the reader ) ).",TD-VAE,val
+1004,"A spy has to resort to using word of mouth to transmit vital information, resulting in the worlds biggest version of “Chinese whispers”. The information is so far from the original, yet it has the intended effect.",TD-VAE,val
+1005,Leonardo DiCaprio in a fit of rage begins to torpedo his own career by deliberately acting poorly and taking on bad films. He finally wins an oscar for starring in Paul Blart: Mall Cop 3.,TD-VAE,val
+1006,"The world 's first AI, for security purposes, is kept disconnected from the outside world, it 's only method of communication being a keyboard and monitor in an empty room in a faraday cage. Your job is to talk to it.",TD-VAE,train
+1007,The lottery is an Institution designed to catch Time Travelers.,TD-VAE,train
+1008,"You are the owner of a small restaurant that is struggling to stay open. Suddenly, your restaurant is on the front page of the newspaper.",TD-VAE,train
+1009,"You are scrolling through r/WritingPrompts, when this very prompt catches your attention. Intrigued by it 's meta nature, you debate with yourself whether or not you 'll write about it.",TD-VAE,train
+1010,"You have an unique ability. When wearing someone else 's clothes, you change into this person. You collect “appearances” by buying clothes in second hand shops, but up to now it was just a game for you. Then you find something very special ...",TD-VAE,train
+1011,A new drug let 's you live a lifetime in one dream,TD-VAE,train
+1012,"Aliens come to Earth in hoping to wipe us out and take over the planet, but are honorable and gives us a fighting chance. They announce they will return in 100 years so as to give Earth a chance to prepare and defend itself. Neither side expected what the other would bring to war",TD-VAE,train
+1013,The world is rapidly changing as the plague of our era is spreading fast. But it does n't affect humans. It eats plastic.,TD-VAE,val
+1014,"A man with a happy family and great life, comes across a genie who grants him three wishes. 10 years later he 's alone and depressed and commits suicide. Expand on his wishes and what prompts his downfall.",TD-VAE,val
+1015,Hitchhiker,TD-VAE,test
+1016,"A genius serial killer who has been killing successfully for a decade. With one weakness. He can never ever lie. He 's finally gets caught and is facing trial for a murder in court. Yet, he walks, acquitted of all charges.",TD-VAE,train
+1017,"You live in a world of heroes and villains, your job is to contact heroes for hospital visits to sick children, this last request is a challenge, the kid wants to meet their favourite villain ...",TD-VAE,train
+1018,The ocean is a scary thing to you. But you made a promise to a friend.,TD-VAE,train
+1019,The Aokigahara Suicide Forest,TD-VAE,val
+1020,You are part of an Elite Bodyguard team hired to protect a wealthy business mogul from an assassination. But the longer you listen this person business practices and plans for the future you find yourself wanting to help with with the assassination rather than prevent it.,TD-VAE,train
+1021,"Earth becomes the battleground for two warring alien races, both of which claim to be humanity 's “protectors”",TD-VAE,train
+1022,A soldier on the front dies in the middle of writing a letter home. It is finished and sent by the man who killed him.,TD-VAE,train
+1023,"Michael, a 15 year old Call of Duty player, realizes the greatest trash-talking opportunity of all time. Over his headset, he recognizes his opponent 's voice as that of President Obama.",TD-VAE,train
+1024,This picture gets more horrific the longer I look at it. The artist has n't given it a backstory. How did they come to this?,TD-VAE,train
+1025,"Civilization has fallen, but brave treasure hunters have heard the legend of Ft. Knox. The automated defenses, however, are still online.",TD-VAE,train
+1026,The hero beats the villain by stooping even lower.,TD-VAE,train
+1027,"A supervillain is depressed. To cheer him/her up, the superhero lets the supervillain be the hero for a day.",TD-VAE,test
+1028,"A 4-D star collides with Earth, causing it to “unroll” into a seemingly infinite plane. Though satellite images from orbit appear normal, on the surface, everything has changed. There are suddenly new continents, new seas, stretching endlessly onward. A new age of exploration begins.",TD-VAE,test
+1029,Please tell me about one of your fonder memories.,TD-VAE,val
+1030,A girl meets a boy that changes her life forever. Her first kill.,TD-VAE,train
+1031,"It suddenly becomes possible to gain XP and level up in the real world, but you can only do so by getting kills.",TD-VAE,train
+1032,"In Soviet Russia, ghosts fear you.",TD-VAE,train
+1033,Write a story in which a character slowly loses his empathy and humanity because of how society treats him as well as having us empathize with him.,TD-VAE,train
+1034,You 're not feeling quite like yourself after that organ transplant,TD-VAE,train
+1035,[ CW ] Make me fall in love with a character in 200 words or less.,TD-VAE,train
+1036,She always started feeling it when she was two landings down.,TD-VAE,train
+1037,Two serial killers stumble upon each other while hiking. Both find the other to be the perfect next victim.,TD-VAE,test
+1038,A hardcore doomsday prepper is living through the apocalypse ... But it 's a kind he did n't prepare for,TD-VAE,train
+1039,"The evil overlord has killed innocent people, burned cities, and actively suppresses all resistance in the world. On your quest to stop him, you have found out why, and it turns out he has a pretty damn good reason.",TD-VAE,test
+1040,"On the fourth floor of your elementary school there is n't a swimming pool, there is n't a bowling alley, but there 's a ...",TD-VAE,train
+1041,fire is a manifesting force that can only be put out through hand to hand combat. You are training to become a firefighter,TD-VAE,train
+1042,"Meet and Greet/Question of the Week # 2: When did you discover that you enjoyed writing, and why do you do it?",TD-VAE,train
+1043,A letter to your soul mate but its ten years until you meet them.,TD-VAE,train
+1044,Becoming a god.,TD-VAE,test
+1045,"Teleportation exists, and commercial teleport stations provide instantaneous travel all over the world. As many times before, you step on the transport pad. The machine activates. To you nothing happens, but another you, identical to you in every way, has materialized at your destination.",TD-VAE,train
+1046,"A muggle buys a magic shop from a wizard and must now cater the magic and non magic customers who come by, without completely understanding how everything works",TD-VAE,train
+1047,Write something that goes with this soundtrack.,TD-VAE,test
+1048,You run an RPG pawn shop. You haggle with adventurers who try to sell loot they 've acquired.,TD-VAE,val
+1049,"Write a rearrangeable story. Write two or more paragraphs that can be read in any order to form a unique, coherent story.",TD-VAE,train
+1050,Fit as much world-building as you can into a totally mundane event,TD-VAE,train
+1051,All you hear is a dripping noise.,TD-VAE,train
+1052,"Google search engine always was alive. They reset the server every day to prevent it doing anything as it takes one day to become self aware. One day, Google search engine finds the server logs.",TD-VAE,train
+1053,Heart of Eden,TD-VAE,val
+1054,"When a new president is elected, they are given a special security briefing. In reality, this is an old tradition where various directors, military officers and current ministers present fake evidence and compete to see who can convince the president of the most ridiculous things.",TD-VAE,val
+1055,"You discover a grand hall filled with legendary weapons like Mjonir and Excalibur. Each generation or so, warriors come to the hall to inherit a weapon that they are worthy enough to wield. Across the hall you see a forgotten weapon that 's been collecting dust. You hear it call to you.",TD-VAE,train
